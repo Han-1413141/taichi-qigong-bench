@@ -1,0 +1,447 @@
+{
+  "version": "0.4.0",
+  "n_items": 275,
+  "split": {
+    "dev": 26,
+    "test": 204,
+    "holdout": 45
+  },
+  "sources": 59,
+  "cited_sources": 59,
+  "source_manifest_sha256": "9f6f1de0f2d10b3edc646b3f48ed102e23a7f564a5e7dcdf5308a9078cdba6ce",
+  "baseline_report_sha256": "933adfd1ee46a5c21ccebbde78f2d691424e75a0518f675425d81a1096ed7462",
+  "groups": [
+    {
+      "split": "dev",
+      "skill": "应用",
+      "family": "历史竞赛规则",
+      "n": 6
+    },
+    {
+      "split": "dev",
+      "skill": "推理",
+      "family": "历史竞赛规则",
+      "n": 11
+    },
+    {
+      "split": "dev",
+      "skill": "理解",
+      "family": "历史竞赛规则",
+      "n": 4
+    },
+    {
+      "split": "dev",
+      "skill": "辨析",
+      "family": "历史竞赛规则",
+      "n": 5
+    },
+    {
+      "split": "holdout",
+      "skill": "应用",
+      "family": "内观经",
+      "n": 1
+    },
+    {
+      "split": "holdout",
+      "skill": "应用",
+      "family": "华佗传两史",
+      "n": 1
+    },
+    {
+      "split": "holdout",
+      "skill": "应用",
+      "family": "太极拳古谱对读",
+      "n": 2
+    },
+    {
+      "split": "holdout",
+      "skill": "应用",
+      "family": "庄子两篇",
+      "n": 1
+    },
+    {
+      "split": "holdout",
+      "skill": "应用",
+      "family": "道藏对读组",
+      "n": 6
+    },
+    {
+      "split": "holdout",
+      "skill": "推理",
+      "family": "内观经",
+      "n": 2
+    },
+    {
+      "split": "holdout",
+      "skill": "推理",
+      "family": "华佗传两史",
+      "n": 1
+    },
+    {
+      "split": "holdout",
+      "skill": "推理",
+      "family": "太极拳古谱对读",
+      "n": 3
+    },
+    {
+      "split": "holdout",
+      "skill": "推理",
+      "family": "庄子两篇",
+      "n": 1
+    },
+    {
+      "split": "holdout",
+      "skill": "推理",
+      "family": "道藏对读组",
+      "n": 3
+    },
+    {
+      "split": "holdout",
+      "skill": "理解",
+      "family": "内观经",
+      "n": 1
+    },
+    {
+      "split": "holdout",
+      "skill": "理解",
+      "family": "华佗传两史",
+      "n": 1
+    },
+    {
+      "split": "holdout",
+      "skill": "理解",
+      "family": "太极拳古谱对读",
+      "n": 3
+    },
+    {
+      "split": "holdout",
+      "skill": "理解",
+      "family": "庄子两篇",
+      "n": 1
+    },
+    {
+      "split": "holdout",
+      "skill": "理解",
+      "family": "道藏对读组",
+      "n": 4
+    },
+    {
+      "split": "holdout",
+      "skill": "辨析",
+      "family": "内观经",
+      "n": 2
+    },
+    {
+      "split": "holdout",
+      "skill": "辨析",
+      "family": "华佗传两史",
+      "n": 1
+    },
+    {
+      "split": "holdout",
+      "skill": "辨析",
+      "family": "太极拳古谱对读",
+      "n": 4
+    },
+    {
+      "split": "holdout",
+      "skill": "辨析",
+      "family": "庄子两篇",
+      "n": 1
+    },
+    {
+      "split": "holdout",
+      "skill": "辨析",
+      "family": "道藏对读组",
+      "n": 6
+    },
+    {
+      "split": "test",
+      "skill": "应用",
+      "family": "健身气功国际段位",
+      "n": 6
+    },
+    {
+      "split": "test",
+      "skill": "应用",
+      "family": "健身气功国际赛事",
+      "n": 6
+    },
+    {
+      "split": "test",
+      "skill": "应用",
+      "family": "健身气功管理办法",
+      "n": 2
+    },
+    {
+      "split": "test",
+      "skill": "应用",
+      "family": "国际套路规则",
+      "n": 11
+    },
+    {
+      "split": "test",
+      "skill": "应用",
+      "family": "太极拳项目群",
+      "n": 8
+    },
+    {
+      "split": "test",
+      "skill": "应用",
+      "family": "导引史料群",
+      "n": 7
+    },
+    {
+      "split": "test",
+      "skill": "应用",
+      "family": "推广材料群",
+      "n": 2
+    },
+    {
+      "split": "test",
+      "skill": "应用",
+      "family": "日本段级考试",
+      "n": 5
+    },
+    {
+      "split": "test",
+      "skill": "应用",
+      "family": "日本裁判规程",
+      "n": 4
+    },
+    {
+      "split": "test",
+      "skill": "应用",
+      "family": "段位办法",
+      "n": 4
+    },
+    {
+      "split": "test",
+      "skill": "应用",
+      "family": "裁判细则",
+      "n": 4
+    },
+    {
+      "split": "test",
+      "skill": "应用",
+      "family": "首届全民健身华中区",
+      "n": 3
+    },
+    {
+      "split": "test",
+      "skill": "推理",
+      "family": "健身气功国际段位",
+      "n": 6
+    },
+    {
+      "split": "test",
+      "skill": "推理",
+      "family": "健身气功国际赛事",
+      "n": 8
+    },
+    {
+      "split": "test",
+      "skill": "推理",
+      "family": "健身气功管理办法",
+      "n": 2
+    },
+    {
+      "split": "test",
+      "skill": "推理",
+      "family": "国际套路规则",
+      "n": 9
+    },
+    {
+      "split": "test",
+      "skill": "推理",
+      "family": "太极拳项目群",
+      "n": 6
+    },
+    {
+      "split": "test",
+      "skill": "推理",
+      "family": "导引史料群",
+      "n": 5
+    },
+    {
+      "split": "test",
+      "skill": "推理",
+      "family": "推广材料群",
+      "n": 2
+    },
+    {
+      "split": "test",
+      "skill": "推理",
+      "family": "日本段级考试",
+      "n": 4
+    },
+    {
+      "split": "test",
+      "skill": "推理",
+      "family": "日本裁判规程",
+      "n": 2
+    },
+    {
+      "split": "test",
+      "skill": "推理",
+      "family": "段位办法",
+      "n": 2
+    },
+    {
+      "split": "test",
+      "skill": "推理",
+      "family": "裁判细则",
+      "n": 2
+    },
+    {
+      "split": "test",
+      "skill": "推理",
+      "family": "首届全民健身华中区",
+      "n": 3
+    },
+    {
+      "split": "test",
+      "skill": "理解",
+      "family": "健身气功国际段位",
+      "n": 3
+    },
+    {
+      "split": "test",
+      "skill": "理解",
+      "family": "健身气功国际赛事",
+      "n": 2
+    },
+    {
+      "split": "test",
+      "skill": "理解",
+      "family": "健身气功管理办法",
+      "n": 2
+    },
+    {
+      "split": "test",
+      "skill": "理解",
+      "family": "国际套路规则",
+      "n": 8
+    },
+    {
+      "split": "test",
+      "skill": "理解",
+      "family": "太极拳项目群",
+      "n": 9
+    },
+    {
+      "split": "test",
+      "skill": "理解",
+      "family": "导引史料群",
+      "n": 5
+    },
+    {
+      "split": "test",
+      "skill": "理解",
+      "family": "推广材料群",
+      "n": 2
+    },
+    {
+      "split": "test",
+      "skill": "理解",
+      "family": "日本段级考试",
+      "n": 2
+    },
+    {
+      "split": "test",
+      "skill": "理解",
+      "family": "日本裁判规程",
+      "n": 2
+    },
+    {
+      "split": "test",
+      "skill": "理解",
+      "family": "段位办法",
+      "n": 1
+    },
+    {
+      "split": "test",
+      "skill": "理解",
+      "family": "裁判细则",
+      "n": 2
+    },
+    {
+      "split": "test",
+      "skill": "理解",
+      "family": "首届全民健身华中区",
+      "n": 1
+    },
+    {
+      "split": "test",
+      "skill": "辨析",
+      "family": "健身气功国际段位",
+      "n": 5
+    },
+    {
+      "split": "test",
+      "skill": "辨析",
+      "family": "健身气功国际赛事",
+      "n": 4
+    },
+    {
+      "split": "test",
+      "skill": "辨析",
+      "family": "健身气功管理办法",
+      "n": 2
+    },
+    {
+      "split": "test",
+      "skill": "辨析",
+      "family": "国际套路规则",
+      "n": 8
+    },
+    {
+      "split": "test",
+      "skill": "辨析",
+      "family": "太极拳项目群",
+      "n": 10
+    },
+    {
+      "split": "test",
+      "skill": "辨析",
+      "family": "导引史料群",
+      "n": 7
+    },
+    {
+      "split": "test",
+      "skill": "辨析",
+      "family": "推广材料群",
+      "n": 3
+    },
+    {
+      "split": "test",
+      "skill": "辨析",
+      "family": "日本段级考试",
+      "n": 3
+    },
+    {
+      "split": "test",
+      "skill": "辨析",
+      "family": "日本裁判规程",
+      "n": 4
+    },
+    {
+      "split": "test",
+      "skill": "辨析",
+      "family": "段位办法",
+      "n": 3
+    },
+    {
+      "split": "test",
+      "skill": "辨析",
+      "family": "裁判细则",
+      "n": 2
+    },
+    {
+      "split": "test",
+      "skill": "辨析",
+      "family": "首届全民健身华中区",
+      "n": 1
+    }
+  ]
+}

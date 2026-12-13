@@ -1,0 +1,592 @@
+[
+  {
+    "source_id": "KR5c0022_000",
+    "title": "DZ0641 太上老君内观经，三家本11册396页起，HFL",
+    "url": "https://raw.githubusercontent.com/kanripo/KR5c0022/master/KR5c0022_000.txt",
+    "landing": "https://raw.githubusercontent.com/kanripo/KR5c0022/master/KR5c0022_000.txt",
+    "accessed": "2026-12-12",
+    "bytes": 6719,
+    "sha256": "1df216af36b1d1eedcac8215dc73479c3b3cb5ff04d386b54ada3dd98de7a54b",
+    "cited_by_items": 6
+  },
+  {
+    "source_id": "KR5c0215_000",
+    "title": "DZ0818 太清导引养生经，三家本18册394页起，HFL",
+    "url": "https://raw.githubusercontent.com/kanripo/KR5c0215/master/KR5c0215_000.txt",
+    "landing": "https://raw.githubusercontent.com/kanripo/KR5c0215/master/KR5c0215_000.txt",
+    "accessed": "2026-12-12",
+    "bytes": 18872,
+    "sha256": "8a9649715f739db8aea47b1040f2a51c98bf759ddcc10631f2ba13ccab802e4e",
+    "cited_by_items": 3
+  },
+  {
+    "source_id": "KR5c0235_001",
+    "title": "DZ0838 養性延命錄卷上，三家本18册474页起，HFL",
+    "url": "https://raw.githubusercontent.com/kanripo/KR5c0235/master/KR5c0235_001.txt",
+    "landing": "https://raw.githubusercontent.com/kanripo/KR5c0235/master/KR5c0235_001.txt",
+    "accessed": "2026-12-12",
+    "bytes": 20992,
+    "sha256": "64ce3e6e7513f19bfb61e7fe79c247da8a477807f06f9773fce2121d1b6bc644",
+    "cited_by_items": 2
+  },
+  {
+    "source_id": "KR5c0235_002",
+    "title": "DZ0838 養性延命錄卷下，三家本18册474页起，HFL",
+    "url": "https://raw.githubusercontent.com/kanripo/KR5c0235/master/KR5c0235_002.txt",
+    "landing": "https://raw.githubusercontent.com/kanripo/KR5c0235/master/KR5c0235_002.txt",
+    "accessed": "2026-12-12",
+    "bytes": 14600,
+    "sha256": "b05700beb71e423b92b46cbc73ad4326c28f0a0919414768226487e41517f61f",
+    "cited_by_items": 4
+  },
+  {
+    "source_id": "KR5d0055_032",
+    "title": "DZ1032 雲笈七籤卷三十二，三家本22册，HFL",
+    "url": "https://raw.githubusercontent.com/kanripo/KR5d0055/master/KR5d0055_032.txt",
+    "landing": "https://raw.githubusercontent.com/kanripo/KR5d0055/master/KR5d0055_032.txt",
+    "accessed": "2026-12-12",
+    "bytes": 26763,
+    "sha256": "e747423803e9f13ccaace339ef11b519c0515070dd18eb34840dd0fd2928a31b",
+    "cited_by_items": 5
+  },
+  {
+    "source_id": "KR5d0055_034",
+    "title": "DZ1032 雲笈七籤卷三十四，三家本22册，HFL",
+    "url": "https://raw.githubusercontent.com/kanripo/KR5d0055/master/KR5d0055_034.txt",
+    "landing": "https://raw.githubusercontent.com/kanripo/KR5d0055/master/KR5d0055_034.txt",
+    "accessed": "2026-12-12",
+    "bytes": 17312,
+    "sha256": "3cb43afc1cfd342e0a3609a744abbe5b2e44f7dd44c7e04b77f9d44605e4618e",
+    "cited_by_items": 3
+  },
+  {
+    "source_id": "KR5d0055_094",
+    "title": "DZ1032 雲笈七籤卷九十四，三家本22册，HFL",
+    "url": "https://raw.githubusercontent.com/kanripo/KR5d0055/master/KR5d0055_094.txt",
+    "landing": "https://raw.githubusercontent.com/kanripo/KR5d0055/master/KR5d0055_094.txt",
+    "accessed": "2026-12-12",
+    "bytes": 17943,
+    "sha256": "4bef8b39ec7663a85f09b5937e0b5f9a7d0257b8c3d973f0a7c4686693ccdb19",
+    "cited_by_items": 5
+  },
+  {
+    "source_id": "KR5d0059_000",
+    "title": "DZ1036 坐忘論序，三家本22册891页起，HFL",
+    "url": "https://raw.githubusercontent.com/kanripo/KR5d0059/master/KR5d0059_000.txt",
+    "landing": "https://raw.githubusercontent.com/kanripo/KR5d0059/master/KR5d0059_000.txt",
+    "accessed": "2026-12-12",
+    "bytes": 1590,
+    "sha256": "5969930a1c782acdbbb524c95707e98427123d5aff04a170c6439db4b479272c",
+    "cited_by_items": 3
+  },
+  {
+    "source_id": "KR5d0059_001",
+    "title": "DZ1036 坐忘论，司马承祯，三家本22册891页起，HFL",
+    "url": "https://raw.githubusercontent.com/kanripo/KR5d0059/master/KR5d0059_001.txt",
+    "landing": "https://raw.githubusercontent.com/kanripo/KR5d0059/master/KR5d0059_001.txt",
+    "accessed": "2026-12-12",
+    "bytes": 19342,
+    "sha256": "0bf6608f9b377ea91b52838d8d4b8fbcb1561f02ecf7152663a625a47d820ced",
+    "cited_by_items": 9
+  },
+  {
+    "source_id": "chart1.json",
+    "title": "Wellcome Collection，sybqrqu7，L0040263，Daoyin tu",
+    "url": "https://api.wellcomecollection.org/catalogue/v2/works/sybqrqu7",
+    "landing": "https://wellcomecollection.org/works/sybqrqu7",
+    "accessed": "2026-12-12",
+    "bytes": 881,
+    "sha256": "19f992de40f40585044253f91c55e9237f0b97f037d0c2457041f85bb957cacd",
+    "cited_by_items": 1
+  },
+  {
+    "source_id": "chart2.json",
+    "title": "Wellcome Collection，rrb7c7cm，L0036007，Daoyin tu",
+    "url": "https://api.wellcomecollection.org/catalogue/v2/works/rrb7c7cm",
+    "landing": "https://wellcomecollection.org/works/rrb7c7cm",
+    "accessed": "2026-12-12",
+    "bytes": 942,
+    "sha256": "32240bd7692e5729e021a170899d569c2f1b9897e034aec4fa55930857439e7a",
+    "cited_by_items": 1
+  },
+  {
+    "source_id": "hh82",
+    "title": "范晔，后汉书卷八十二下，方术列传，华佗条",
+    "url": "https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B782%E4%B8%8B",
+    "landing": "https://zh.wikisource.org/w/index.php?oldid=14158280",
+    "accessed": "2026-12-12",
+    "bytes": 104554,
+    "sha256": "c4b1091b5b7fcf4215e099343ef6e046df57407fcfcb62ac2af1e7c67635af66",
+    "cited_by_items": 4
+  },
+  {
+    "source_id": "hnmw.pdf",
+    "title": "湖南博物院网站，长沙马王堆汉墓帛书概述",
+    "url": "https://www.hnmuseum.com/sites/default/files/statics/zhutishoucang/03%E9%A9%AC%E7%8E%8B%E5%A0%86%E6%B1%89%E5%A2%93%E5%B8%9B%E4%B9%A6%E9%9B%86%E7%B2%B9/BookOnSilk/001.pdf",
+    "landing": "https://www.hnmuseum.com/sites/default/files/statics/zhutishoucang/03%E9%A9%AC%E7%8E%8B%E5%A0%86%E6%B1%89%E5%A2%93%E5%B8%9B%E4%B9%A6%E9%9B%86%E7%B2%B9/BookOnSilk/001.pdf",
+    "accessed": "2026-12-12",
+    "bytes": 373465,
+    "sha256": "ce616a70e74d821044c5eadc2fe9a8beefd2542709b31b078f4a44740ac71f4c",
+    "cited_by_items": 3
+  },
+  {
+    "source_id": "ih13794",
+    "title": "中国非物质文化遗产网 · 太极拳（杨氏太极拳），河北省永年县",
+    "url": "https://www.ihchina.cn/project_details/13794.html",
+    "landing": "https://www.ihchina.cn/project_details/13794.html",
+    "accessed": "2026-12-12",
+    "bytes": 39227,
+    "sha256": "9e6e7417c9433556d19833b4a594424b7c4ba3b7c2824b04242faec6fbfc6c59",
+    "cited_by_items": 1
+  },
+  {
+    "source_id": "ih13796",
+    "title": "中国非物质文化遗产网 · 太极拳（武氏太极拳），河北省永年县",
+    "url": "https://www.ihchina.cn/project_details/13796.html",
+    "landing": "https://www.ihchina.cn/project_details/13796.html",
+    "accessed": "2026-12-12",
+    "bytes": 38668,
+    "sha256": "dc554c3781cc9516a7302c81ca13e80a91ce5c5b1dee7d70c79041330e9ac956",
+    "cited_by_items": 2
+  },
+  {
+    "source_id": "ih13798",
+    "title": "中国非物质文化遗产网 · 太极拳（李氏太极拳），天津市武清区",
+    "url": "https://www.ihchina.cn/project_details/13798.html",
+    "landing": "https://www.ihchina.cn/project_details/13798.html",
+    "accessed": "2026-12-12",
+    "bytes": 36281,
+    "sha256": "4b747dfdd2891ffc3e210746f5479a961670749ccb264e3e51d94c69524f8aac",
+    "cited_by_items": 2
+  },
+  {
+    "source_id": "ih13799",
+    "title": "中国非物质文化遗产网 · 太极拳（王其和太极拳），河北省任县",
+    "url": "https://www.ihchina.cn/project_details/13799.html",
+    "landing": "https://www.ihchina.cn/project_details/13799.html",
+    "accessed": "2026-12-12",
+    "bytes": 38471,
+    "sha256": "6b811d816d00bd3d78f063a24e22627c99b35e4eaf51ee5df156b378477b34fa",
+    "cited_by_items": 2
+  },
+  {
+    "source_id": "ih13800",
+    "title": "中国非物质文化遗产网 · 太极拳（和氏太极拳），河南省温县",
+    "url": "https://www.ihchina.cn/project_details/13800.html",
+    "landing": "https://www.ihchina.cn/project_details/13800.html",
+    "accessed": "2026-12-12",
+    "bytes": 37566,
+    "sha256": "5258062859631443886dde5251d7e87be7e384ffd649a485edb4c86a5d7abee4",
+    "cited_by_items": 2
+  },
+  {
+    "source_id": "ih23690",
+    "title": "中国非物质文化遗产网 · 太极拳（孙式太极拳），北京市西城区",
+    "url": "https://www.ihchina.cn/project_details/23690.html",
+    "landing": "https://www.ihchina.cn/project_details/23690.html",
+    "accessed": "2026-12-12",
+    "bytes": 37899,
+    "sha256": "b61d2cdc5813672f554b05fe0f7a5ad9f7e3806890c0b13e4d02ee0a273f597a",
+    "cited_by_items": 1
+  },
+  {
+    "source_id": "ih23691",
+    "title": "中国非物质文化遗产网 · 太极拳（孙式太极拳），河北省保定市",
+    "url": "https://www.ihchina.cn/project_details/23691.html",
+    "landing": "https://www.ihchina.cn/project_details/23691.html",
+    "accessed": "2026-12-12",
+    "bytes": 37501,
+    "sha256": "654272503955f0b0f8509d986c4eef3d69557d85f175a9f3a2211bd1a37e2fe8",
+    "cited_by_items": 1
+  },
+  {
+    "source_id": "ih23692",
+    "title": "中国非物质文化遗产网 · 太极拳（吴氏太极拳），上海市",
+    "url": "https://www.ihchina.cn/project_details/23692.html",
+    "landing": "https://www.ihchina.cn/project_details/23692.html",
+    "accessed": "2026-12-12",
+    "bytes": 36527,
+    "sha256": "4c0d8a1bff8897fbf790c39a48758233c8dd4f106a3339069d89041ace74fae8",
+    "cited_by_items": 2
+  },
+  {
+    "source_id": "ih24352",
+    "title": "中国非物质文化遗产网 · 任文，中国入选联合国教科文组织非物质文化遗产名录（名册）项目之太极拳，2021-01-19",
+    "url": "https://www.ihchina.cn/project_details/24352",
+    "landing": "https://www.ihchina.cn/project_details/24352",
+    "accessed": "2026-12-13",
+    "bytes": 37592,
+    "sha256": "377270ac799cd8638330c2ad10645402c96469a5069af175f1dccd7f935f53c5",
+    "cited_by_items": 5
+  },
+  {
+    "source_id": "ihc",
+    "title": "中国非物质文化遗产网 · 太极拳（陈氏太极拳），河南省焦作市",
+    "url": "https://www.ihchina.cn/project_details/13795.html",
+    "landing": "https://www.ihchina.cn/project_details/13795.html",
+    "accessed": "2026-12-12",
+    "bytes": 41612,
+    "sha256": "29668ca052e5f31a70f47c7d944b06aafd78b3f668a5c05867e0114f41845583",
+    "cited_by_items": 1
+  },
+  {
+    "source_id": "ihw",
+    "title": "中国非物质文化遗产网 · 华佗五禽戏，安徽省亳州市",
+    "url": "https://www.ihchina.cn/project_details/13875/",
+    "landing": "https://www.ihchina.cn/project_details/13875/",
+    "accessed": "2026-12-12",
+    "bytes": 35678,
+    "sha256": "5dd69c163ea70b2cd420008d0bf8bcb0e03a580bf6c93f9d4b51754fe4a3e253",
+    "cited_by_items": 2
+  },
+  {
+    "source_id": "ihwe",
+    "title": "中国非物质文化遗产网 · 李彦平，非遗助力健康生活：华佗五禽戏，2020-06-10",
+    "url": "https://www.ihchina.cn/project_details/21012",
+    "landing": "https://www.ihchina.cn/project_details/21012",
+    "accessed": "2026-12-12",
+    "bytes": 39406,
+    "sha256": "507986a50352f4bc28eb81d8df005b668d098c8bf409e6b5eeb5c399fbd2ee12",
+    "cited_by_items": 1
+  },
+  {
+    "source_id": "ihwu",
+    "title": "中国非物质文化遗产网 · 太极拳（吴氏太极拳），北京市大兴区",
+    "url": "https://www.ihchina.cn/project_details/13797.html",
+    "landing": "https://www.ihchina.cn/project_details/13797.html",
+    "accessed": "2026-12-12",
+    "bytes": 36403,
+    "sha256": "b94138897b6660323732344439fa6c710b117e93fa0bf05678364beaf0f78d67",
+    "cited_by_items": 3
+  },
+  {
+    "source_id": "iwuf-2024-rules-cn",
+    "title": "国际武术联合会，2024-09-14 发布 2024 版规则及正式实施日期的公告",
+    "url": "https://www.iwuf.org/news/gjwl/2024/0914/8954.html",
+    "landing": "https://www.iwuf.org/news/gjwl/2024/0914/8954.html",
+    "accessed": "2026-12-13",
+    "bytes": 43557,
+    "sha256": "5f9036ca62a72e0412305695cf529b6f48ddb514f73868e000c4201e2f2b7e4f",
+    "cited_by_items": 1
+  },
+  {
+    "source_id": "iwuf-2024-rules.pdf",
+    "title": "国际武术联合会，武术套路竞赛规则与裁判法（2024），中英文合刊",
+    "url": "https://www.iwuf.org/xhimg/soft/240912/WUSHU-TAOLU-COMPETITION-RULES-AND-JUDGING-METHODS-2024.pdf",
+    "landing": "https://www.iwuf.org/news/gjwl/2024/0914/8954.html",
+    "accessed": "2026-12-13",
+    "bytes": 3732949,
+    "sha256": "84eeed08570bd123b112cbbdf8a65d5257e41d7f14641e76ce45d08422122370",
+    "cited_by_items": 23
+  },
+  {
+    "source_id": "knowledge/gas4",
+    "title": "国家体育总局社会体育指导中心，第一届全国全民健身大赛（华中区）健身气功竞赛规程，2024-05-22",
+    "url": "https://www.sport.gov.cn/n4/n27605950/n27606007/n27606013/c28102040/content.html",
+    "landing": "https://www.sport.gov.cn/n4/n27605950/n27606007/n27606013/c28102040/content.html",
+    "accessed": "2026-12-13",
+    "bytes": 15694,
+    "sha256": "efcaebd3f7fdc7655a13eb8f27f4683246ad1f8da689e63778738cfb2a5aa648",
+    "cited_by_items": 8
+  },
+  {
+    "source_id": "knowledge/ihqf0.pdf",
+    "title": "Chinese Health Qigong Association，The Third China International Health Qigong Tournament and Exchange，2018",
+    "url": "https://www.ihqfo.org/uploadfile/file/20180627/20180627095630_86302.pdf",
+    "landing": "https://www.ihqfo.org/uploadfile/file/20180627/20180627095630_86302.pdf",
+    "accessed": "2026-12-13",
+    "bytes": 306310,
+    "sha256": "8ed231909fd2446296efbedb641bd757d60b98f729886340a9909ce66b4580e2",
+    "cited_by_items": 8
+  },
+  {
+    "source_id": "knowledge/ihqf18.pdf",
+    "title": "国际健身气功联合会，2017年11月《工作手册》，国际健身气功段位制（试行）及末注",
+    "url": "https://www.ihqfo.org/uploadfile/file/20180125/20180125054745_69587.pdf",
+    "landing": "https://www.ihqfo.org/uploadfile/file/20180125/20180125054745_69587.pdf",
+    "accessed": "2026-12-13",
+    "bytes": 1627165,
+    "sha256": "ded86ac39d2055ec9dca6e8c4f70cfac924e72c7541153dd6df29e9a4c9cf340",
+    "cited_by_items": 6
+  },
+  {
+    "source_id": "knowledge/ihqf19.pdf",
+    "title": "国际健身气功联合会，2019年11月目录单行本，国际健身气功段位制（试行）",
+    "url": "https://www.ihqfo.org/uploadfile/file/20191129/20191129070326_33930.pdf",
+    "landing": "https://www.ihqfo.org/uploadfile/file/20191129/20191129070326_33930.pdf",
+    "accessed": "2026-12-13",
+    "bytes": 274009,
+    "sha256": "3f07fe55e88cd803d8e2f659c20a23d7a6e95f03a5c526099d4d1d8cc5fc4a51",
+    "cited_by_items": 19
+  },
+  {
+    "source_id": "knowledge/ihqf2.pdf",
+    "title": "Chinese Health Qigong Association，Health Qigong Competition Rules 2012",
+    "url": "https://www.ihqfo.org/uploadfile/file/20180124/20180124033712_48891.pdf",
+    "landing": "https://www.ihqfo.org/uploadfile/file/20180124/20180124033712_48891.pdf",
+    "accessed": "2026-12-13",
+    "bytes": 451302,
+    "sha256": "b51e59c69611be21bcb31d23818f0ce19fd6b029dc6f7461eb5de0c6a7f85c07",
+    "cited_by_items": 14
+  },
+  {
+    "source_id": "knowledge/ihqf3.pdf",
+    "title": "IHQF 载 The 1st China-Lijiang International Health Qigong Tournament，2017",
+    "url": "https://www.ihqfo.org/uploadfile/file/20180118/20180118065815_41841.pdf",
+    "landing": "https://www.ihqfo.org/uploadfile/file/20180118/20180118065815_41841.pdf",
+    "accessed": "2026-12-13",
+    "bytes": 259935,
+    "sha256": "3c8e5642dd4e6b854da7e0b41d1a15075984eb8943000b247c0a75318616d916",
+    "cited_by_items": 6
+  },
+  {
+    "source_id": "knowledge/ihqf4.pdf",
+    "title": "IHQF，Notice on the 2nd Health Qigong International Referee Upgrading Examination，2019",
+    "url": "https://www.ihqfo.org/uploadfile/file/20190517/20190517043540_66922.pdf",
+    "landing": "https://www.ihqfo.org/uploadfile/file/20190517/20190517043540_66922.pdf",
+    "accessed": "2026-12-13",
+    "bytes": 206377,
+    "sha256": "df0857a8259c394cb3e324a09c777542a01b51264f168a53316e8b9efcf87b3f",
+    "cited_by_items": 10
+  },
+  {
+    "source_id": "knowledge/jp-grade",
+    "title": "日本武術太極拳連盟，公認技能検定制度（段・級位制）の概要，Ⅰ 公認太極拳技能検定",
+    "url": "https://www.jwtf.or.jp/qual/about/grade",
+    "landing": "https://www.jwtf.or.jp/qual/about/grade",
+    "accessed": "2026-12-13",
+    "bytes": 243772,
+    "sha256": "6f47aee1d39074ac55300c57ca3801f124b8ef6be1b9f65c24a5ee74a3087f2e",
+    "cited_by_items": 14
+  },
+  {
+    "source_id": "knowledge/jwtf0.pdf",
+    "title": "公益社団法人日本武術太極拳連盟，公認審判員規程，令和6年3月8日施行",
+    "url": "https://www.jwtf.or.jp/pdf/about/jwtf_judges_regulations.pdf",
+    "landing": "https://www.jwtf.or.jp/pdf/about/jwtf_judges_regulations.pdf",
+    "accessed": "2026-12-13",
+    "bytes": 224821,
+    "sha256": "401cc6975097292ad9cb2f43303ab724a1dbc663a22ac859da31ff17dc599aac",
+    "cited_by_items": 12
+  },
+  {
+    "source_id": "knowledge/unesco-decision",
+    "title": "UNESCO，Decision of the Intergovernmental Committee: 15.COM 8.B.21，Taijiquan",
+    "url": "https://ich.unesco.org/en/decisions/15.COM/8.B.21",
+    "landing": "https://ich.unesco.org/en/decisions/15.COM/8.B.21",
+    "accessed": "2026-12-13",
+    "bytes": 134872,
+    "sha256": "4918d706998ba0312ca1ec2b973502e7881cffc024d4e879950706e07dfe17a0",
+    "cited_by_items": 7
+  },
+  {
+    "source_id": "knowledge/unesco-file",
+    "title": "UNESCO，Taijiquan，Nomination file no. 00424，项目英文简介",
+    "url": "https://ich.unesco.org/en/RL/taijiquan-00424?RL=00424",
+    "landing": "https://ich.unesco.org/en/RL/taijiquan-00424?RL=00424",
+    "accessed": "2026-12-13",
+    "bytes": 166322,
+    "sha256": "905f5711a1f26f7af2440c555b75bb913a5290ee9d99af717670ab123c8282a5",
+    "cited_by_items": 3
+  },
+  {
+    "source_id": "nlc",
+    "title": "中国国家图书馆，列入 UNESCO 非遗名录、名册项目成果展，太极拳",
+    "url": "https://ich.nlc.cn/unesco/detail/26",
+    "landing": "https://ich.nlc.cn/unesco/detail/26",
+    "accessed": "2026-12-12",
+    "bytes": 15205,
+    "sha256": "66ed6da960e1b7e3d9946773764dc5a9a9833b0f6d870ff87e7ace01b89515aa",
+    "cited_by_items": 2
+  },
+  {
+    "source_id": "qg-bdj",
+    "title": "中国健身气功协会，健身气功·八段锦功法源流，2016-12-20",
+    "url": "https://www.sport.gov.cn/qgzx/n5407/c781297/content.html",
+    "landing": "https://www.sport.gov.cn/qgzx/n5407/c781297/content.html",
+    "accessed": "2026-12-13",
+    "bytes": 35282,
+    "sha256": "f7c8526e686bc6b7554adaebb1fa1e82306ab96666b260cb9468f8eadbe8e52c",
+    "cited_by_items": 6
+  },
+  {
+    "source_id": "qg-misc",
+    "title": "中国健身气功协会，健身气功·马王堆导引术功法源流，2016-12-20",
+    "url": "https://www.sport.gov.cn/qgzx/n5407/c781290/content.html",
+    "landing": "https://www.sport.gov.cn/qgzx/n5407/c781290/content.html",
+    "accessed": "2026-12-13",
+    "bytes": 39286,
+    "sha256": "46d6baf2512af6b94521638eb920015f48e8cf166d31b781edf71697b5f6b593",
+    "cited_by_items": 6
+  },
+  {
+    "source_id": "qg-wq",
+    "title": "中国健身气功协会，“健身气功·五禽戏”功法源流，2012-08-03",
+    "url": "https://www.sport.gov.cn/qgzx/n5407/c670035/content.html",
+    "landing": "https://www.sport.gov.cn/qgzx/n5407/c670035/content.html",
+    "accessed": "2026-12-13",
+    "bytes": 32913,
+    "sha256": "39da26012f9856af77571da465dcf1c1c0313ec79dc93e499a8ecd8b54ba82ca",
+    "cited_by_items": 4
+  },
+  {
+    "source_id": "qg-ys",
+    "title": "国家体育总局健身气功管理中心，健身气功器械类功法历史探寻，2016-11-10",
+    "url": "https://www.sport.gov.cn/qgzx/n5407/c775040/content.html",
+    "landing": "https://www.sport.gov.cn/qgzx/n5407/c775040/content.html",
+    "accessed": "2026-12-13",
+    "bytes": 54121,
+    "sha256": "f2b940db839019c2688ce61e5469a6e123047de37ff12df3fe20d18f54c171e4",
+    "cited_by_items": 1
+  },
+  {
+    "source_id": "qg12",
+    "title": "健身气功·导引养生功十二法简介，2012-08-03",
+    "url": "https://www.sport.gov.cn/qgzx/n5407/c670032/content.html",
+    "landing": "https://www.sport.gov.cn/qgzx/n5407/c670032/content.html",
+    "accessed": "2026-12-12",
+    "bytes": 29487,
+    "sha256": "7e3d9a2cde5ca7227e3925539aec629bfc9eeb977aa6392d3f13aee7f8258c73",
+    "cited_by_items": 2
+  },
+  {
+    "source_id": "qg20",
+    "title": "气功字〔2020〕51号，关于健身气功推广功法目录的公告，2020-07-24",
+    "url": "https://www.sport.gov.cn/n315/n20001395/c20007670/content.html",
+    "landing": "https://www.sport.gov.cn/n315/n20001395/c20007670/content.html",
+    "accessed": "2026-12-12",
+    "bytes": 20233,
+    "sha256": "89dbdb67ff6febfbfdf725a856de70335882aa58ed3f55a783e2e02ec5758226",
+    "cited_by_items": 3
+  },
+  {
+    "source_id": "qg2024",
+    "title": "国家体育总局，健身气功管理办法，2024年8月28日公布页面",
+    "url": "https://www.sport.gov.cn/n20001280/n20745751/c28054753/content.html",
+    "landing": "https://www.sport.gov.cn/n20001280/n20745751/c28054753/content.html",
+    "accessed": "2026-12-13",
+    "bytes": 38599,
+    "sha256": "4a95e411cfdb2ccd115528ae0197a7ce58979446eeaefdc137db787b11af30a0",
+    "cited_by_items": 8
+  },
+  {
+    "source_id": "qg26",
+    "title": "中国体育报，贾海红，健身气功新版功法目录发布，体育总局网站，2026-08-28",
+    "url": "https://www.sport.gov.cn/n20001280/n20001265/n20067533/c29891430/content.html",
+    "landing": "https://www.sport.gov.cn/n20001280/n20001265/n20067533/c29891430/content.html",
+    "accessed": "2026-12-12",
+    "bytes": 16464,
+    "sha256": "142a5dbd096d54bf98f28d2b79775d72ca0c4f763a925406c17a0c8ab26d839d",
+    "cited_by_items": 3
+  },
+  {
+    "source_id": "qgd",
+    "title": "健身气功运动水平等级（段位）评定办法（试行），2026-02-25网页",
+    "url": "https://www.sport.gov.cn/qgzx/n5405/c29442014/content.html",
+    "landing": "https://www.sport.gov.cn/qgzx/n5405/c29442014/content.html",
+    "accessed": "2026-12-12",
+    "bytes": 73300,
+    "sha256": "b307d290fdd941b7e3b60a92d27227515312e3e235f053bd25c55a42c5610b31",
+    "cited_by_items": 10
+  },
+  {
+    "source_id": "qgdw",
+    "title": "中国健身气功协会，健身气功·大舞功法源流，2016-12-20",
+    "url": "https://www.sport.gov.cn/qgzx/n5407/c781294/content.html",
+    "landing": "https://www.sport.gov.cn/qgzx/n5407/c781294/content.html",
+    "accessed": "2026-12-12",
+    "bytes": 31980,
+    "sha256": "ae92d3029a00dcab7f48dcf5b584da085cf8a0c22ccfc1bd0664a48dfab0f5e8",
+    "cited_by_items": 2
+  },
+  {
+    "source_id": "qgj",
+    "title": "中国健身气功协会关于印发健身气功裁判员管理办法实施细则的通知，2025-03-21",
+    "url": "https://www.sport.gov.cn/qgzx/n5402/c28561485/content.html",
+    "landing": "https://www.sport.gov.cn/qgzx/n5402/c28561485/content.html",
+    "accessed": "2026-12-12",
+    "bytes": 58823,
+    "sha256": "5857742ca733c8af160d0f9a0faec57aab971d00c6970f17a572881c2d12c0ab",
+    "cited_by_items": 10
+  },
+  {
+    "source_id": "qgmw",
+    "title": "健身气功杂志，两汉时期的气功，2016-12-20",
+    "url": "https://www.sport.gov.cn/qgzx/n5407/c781287/content.html",
+    "landing": "https://www.sport.gov.cn/qgzx/n5407/c781287/content.html",
+    "accessed": "2026-12-12",
+    "bytes": 30550,
+    "sha256": "09d59353d99a4401d71cc57d765c2b29ad1bbdf84a250cd8dcb124be0a9dedc7",
+    "cited_by_items": 1
+  },
+  {
+    "source_id": "qgrule",
+    "title": "国家体育总局健身气功管理中心，健身气功竞赛规则（试行）2007年4月版，2009-05-26上网",
+    "url": "https://www.sport.gov.cn/qgzx/n5405/c668311/content.html",
+    "landing": "https://www.sport.gov.cn/qgzx/n5405/c668311/content.html",
+    "accessed": "2026-12-12",
+    "bytes": 90273,
+    "sha256": "d5da5855eac8380d2203a0a2a2db80f86ce2246590b8e757b3100112a83da7e1",
+    "cited_by_items": 12
+  },
+  {
+    "source_id": "sg29",
+    "title": "陈寿，三国志卷二十九，方技传，华佗条",
+    "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B729",
+    "landing": "https://zh.wikisource.org/w/index.php?oldid=14160213",
+    "accessed": "2026-12-12",
+    "bytes": 137431,
+    "sha256": "5411850df30c99f5702551c836fbbcdaa96f3c7f5397cd36f4c952c3e50d3211",
+    "cited_by_items": 4
+  },
+  {
+    "source_id": "wfa/7.pdf",
+    "title": "亚洲武术联合会，Appendix 5. Pair Taijiquan Competition Rules and Judging Methods (trial)，英文",
+    "url": "https://wfa-asia.org/en/uploads/ueditor/php/upload/file/20250107/1736219133811684.pdf",
+    "landing": "https://wfa-asia.org/en/download",
+    "accessed": "2026-12-13",
+    "bytes": 253749,
+    "sha256": "9182767d17335537023e858019a06b95e1162c3d9f61fd5b7aeee2f7ed96a5a5",
+    "cited_by_items": 12
+  },
+  {
+    "source_id": "wk-tjqj",
+    "title": "太極拳經，合编繁体转录，按分篇定位",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E6%A5%B5%E6%8B%B3%E7%B6%93",
+    "landing": "https://zh.wikisource.org/w/index.php?oldid=2485224",
+    "accessed": "2026-12-13",
+    "bytes": 62009,
+    "sha256": "72ac44916bb03af6d97eb272303765fb5df3c6643a79026bcc394879f51d7b13",
+    "cited_by_items": 12
+  },
+  {
+    "source_id": "wk-tjql",
+    "title": "太極拳論，单篇繁体转录，来源版本不详",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E6%9E%81%E6%8B%B3%E8%AE%BA",
+    "landing": "https://zh.wikisource.org/w/index.php?oldid=1773617",
+    "accessed": "2026-12-13",
+    "bytes": 62384,
+    "sha256": "8da3c95c3e0adc7f08f6131b365ad49eacf13907187ca3e124deb586c6ede2ec",
+    "cited_by_items": 5
+  },
+  {
+    "source_id": "zy",
+    "title": "庄子·刻意",
+    "url": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90/%E5%88%BB%E6%84%8F",
+    "landing": "https://zh.wikisource.org/w/index.php?oldid=11117701",
+    "accessed": "2026-12-12",
+    "bytes": 60457,
+    "sha256": "cd7805e32aacd59e0d6dc2cdab453528e43c09dbf2464ace60302e6f648bef96",
+    "cited_by_items": 2
+  },
+  {
+    "source_id": "zz",
+    "title": "庄子·大宗师",
+    "url": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90/%E5%A4%A7%E5%AE%97%E5%B8%AB",
+    "landing": "https://zh.wikisource.org/w/index.php?oldid=11117689",
+    "accessed": "2026-12-12",
+    "bytes": 70800,
+    "sha256": "ea234bca708a7090b0941c200e539839cb663a727ae56df8902d9f9dad10c22f",
+    "cited_by_items": 2
+  }
+]

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.tmp
+.venv/
+.env*
+.cache/
+local/
+private/
+originals/
+runs/
+secrets/
+*.sqlite*
+*.dpapi
+.DS_Store
+Thumbs.db

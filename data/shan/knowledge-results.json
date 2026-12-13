@@ -1,0 +1,102 @@
+{
+  "scope": "knowledge",
+  "version": "0.4.0",
+  "manifest_sha256": "9f6f1de0f2d10b3edc646b3f48ed102e23a7f564a5e7dcdf5308a9078cdba6ce",
+  "by_split": {
+    "dev": {
+      "echo": {
+        "run": "k040-dev-echo",
+        "report_sha256": "4c8a28a1d3a8aa338fe18c0a51b827fd7ff7e9115bfe79f33cefce2d0aa32696",
+        "scores": {
+          "n": 26,
+          "counts": {
+            "abstain": 15,
+            "incorrect": 11
+          },
+          "coverage": 0.423077,
+          "exact_all": 0.0,
+          "accuracy_answered": 0.0,
+          "selective_utility": -0.423077
+        }
+      },
+      "constant": {
+        "run": "k040-dev-constant",
+        "report_sha256": "a277746c21bc088a5060eb9f3132dc8f72e544877fa499e0a724bef196b6ed29",
+        "scores": {
+          "n": 26,
+          "counts": {
+            "incorrect": 25,
+            "correct": 1
+          },
+          "coverage": 1.0,
+          "exact_all": 0.038462,
+          "accuracy_answered": 0.038462,
+          "selective_utility": -0.923077
+        }
+      }
+    },
+    "test": {
+      "echo": {
+        "run": "k040-test-echo",
+        "report_sha256": "18ee31b17ef7331e69c75c4c1ed46dfe8e0cc3f87e35307cbaabb25f95cb9508",
+        "scores": {
+          "n": 204,
+          "counts": {
+            "abstain": 152,
+            "incorrect": 52
+          },
+          "coverage": 0.254902,
+          "exact_all": 0.0,
+          "accuracy_answered": 0.0,
+          "selective_utility": -0.254902
+        }
+      },
+      "constant": {
+        "run": "k040-test-constant",
+        "report_sha256": "5f8afaa36e5a8c47958dfbb611071a16075c9fe9f57af85c7bd4685657a1b92b",
+        "scores": {
+          "n": 204,
+          "counts": {
+            "incorrect": 200,
+            "correct": 4
+          },
+          "coverage": 1.0,
+          "exact_all": 0.019608,
+          "accuracy_answered": 0.019608,
+          "selective_utility": -0.960784
+        }
+      }
+    },
+    "holdout": {
+      "echo": {
+        "run": "k040-holdout-echo",
+        "report_sha256": "bb42f93550b8067c5abbfdebf34ca2b708256ccfe254df1159ea7815d224f17b",
+        "scores": {
+          "n": 45,
+          "counts": {
+            "abstain": 29,
+            "incorrect": 16
+          },
+          "coverage": 0.355556,
+          "exact_all": 0.0,
+          "accuracy_answered": 0.0,
+          "selective_utility": -0.355556
+        }
+      },
+      "constant": {
+        "run": "k040-holdout-constant",
+        "report_sha256": "fc3bda6b8e04b1d6add8696638969feda6f89494d00f660e964e4920c86df965",
+        "scores": {
+          "n": 45,
+          "counts": {
+            "incorrect": 45
+          },
+          "coverage": 1.0,
+          "exact_all": 0.0,
+          "accuracy_answered": 0.0,
+          "selective_utility": -1.0
+        }
+      }
+    }
+  }
+}

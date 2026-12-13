@@ -1,0 +1,255 @@
+{
+  "version": "0.8.0",
+  "n_items": 2727,
+  "split": {
+    "dev": 446,
+    "test": 702,
+    "holdout": 1579
+  },
+  "sources": 593,
+  "cited_sources": 578,
+  "source_manifest_sha256": "4a1310e7759d86cabe75df2c79742d303f0692c0fcb0d824ae60393c0c1aad46",
+  "baseline_report_sha256": "4577fb53ffedb79eb02d72fe55c39c73b1fd57460f1743fc5ff3faa2fdbeb25f",
+  "groups": [
+    {
+      "split": "dev",
+      "track": "contest",
+      "family": "JP-GAMES",
+      "n": 7
+    },
+    {
+      "split": "dev",
+      "track": "contest",
+      "family": "JP-JOC",
+      "n": 9
+    },
+    {
+      "split": "dev",
+      "track": "contest",
+      "family": "JP-NATIONAL",
+      "n": 430
+    },
+    {
+      "split": "holdout",
+      "track": "contest",
+      "family": "AU-KWA",
+      "n": 37
+    },
+    {
+      "split": "holdout",
+      "track": "contest",
+      "family": "FR-OPEN",
+      "n": 17
+    },
+    {
+      "split": "holdout",
+      "track": "contest",
+      "family": "INTL-MIXED",
+      "n": 137
+    },
+    {
+      "split": "holdout",
+      "track": "contest",
+      "family": "IWUF-WJC",
+      "n": 26
+    },
+    {
+      "split": "holdout",
+      "track": "contest",
+      "family": "IWUF-WKC",
+      "n": 67
+    },
+    {
+      "split": "holdout",
+      "track": "contest",
+      "family": "IWUF-WTJQC",
+      "n": 236
+    },
+    {
+      "split": "holdout",
+      "track": "contest",
+      "family": "IWUF-WWC",
+      "n": 38
+    },
+    {
+      "split": "holdout",
+      "track": "contest",
+      "family": "SK-OPEN",
+      "n": 24
+    },
+    {
+      "split": "holdout",
+      "track": "contest",
+      "family": "TW-GAMES",
+      "n": 7
+    },
+    {
+      "split": "holdout",
+      "track": "contest",
+      "family": "TW-PUBLIC",
+      "n": 116
+    },
+    {
+      "split": "holdout",
+      "track": "dpsi",
+      "family": "FRONT-DPSI",
+      "n": 9
+    },
+    {
+      "split": "holdout",
+      "track": "duel_rank",
+      "family": "KR-RANK",
+      "n": 11
+    },
+    {
+      "split": "holdout",
+      "track": "expert_class",
+      "family": "PLOS-PLANTAR",
+      "n": 30
+    },
+    {
+      "split": "holdout",
+      "track": "finger_distance",
+      "family": "WQ-MENDELEY",
+      "n": 30
+    },
+    {
+      "split": "holdout",
+      "track": "finger_distance_control",
+      "family": "WQ-MENDELEY",
+      "n": 30
+    },
+    {
+      "split": "holdout",
+      "track": "fitness_index",
+      "family": "PEERJ-TCC",
+      "n": 71
+    },
+    {
+      "split": "holdout",
+      "track": "grip",
+      "family": "FIG-24117183",
+      "n": 24
+    },
+    {
+      "split": "holdout",
+      "track": "grip_control",
+      "family": "FIG-24117183",
+      "n": 26
+    },
+    {
+      "split": "holdout",
+      "track": "grip_sum_lb",
+      "family": "AUCK-5960008",
+      "n": 43
+    },
+    {
+      "split": "holdout",
+      "track": "grip_sum_lb_control",
+      "family": "AUCK-5960008",
+      "n": 36
+    },
+    {
+      "split": "holdout",
+      "track": "oxygen",
+      "family": "REPOD-VO2",
+      "n": 14
+    },
+    {
+      "split": "holdout",
+      "track": "oxygen_control",
+      "family": "REPOD-VO2",
+      "n": 31
+    },
+    {
+      "split": "holdout",
+      "track": "qg_hr",
+      "family": "DANS-QG",
+      "n": 32
+    },
+    {
+      "split": "holdout",
+      "track": "rank",
+      "family": "KR-RANK",
+      "n": 41
+    },
+    {
+      "split": "holdout",
+      "track": "round_rank",
+      "family": "TW-PUBLIC",
+      "n": 101
+    },
+    {
+      "split": "holdout",
+      "track": "seated_walk",
+      "family": "SIT-6MWD",
+      "n": 73
+    },
+    {
+      "split": "holdout",
+      "track": "seated_walk_control",
+      "family": "SIT-6MWD",
+      "n": 78
+    },
+    {
+      "split": "holdout",
+      "track": "teacher",
+      "family": "UMONS-YANG",
+      "n": 12
+    },
+    {
+      "split": "holdout",
+      "track": "tug",
+      "family": "PLOS-WQ-TUG",
+      "n": 26
+    },
+    {
+      "split": "holdout",
+      "track": "tug_control",
+      "family": "PLOS-WQ-TUG",
+      "n": 26
+    },
+    {
+      "split": "holdout",
+      "track": "walk",
+      "family": "PHYSIONET-TC",
+      "n": 23
+    },
+    {
+      "split": "holdout",
+      "track": "walk6",
+      "family": "PLOS-6MWT",
+      "n": 54
+    },
+    {
+      "split": "holdout",
+      "track": "walk6_control",
+      "family": "PLOS-6MWT",
+      "n": 27
+    },
+    {
+      "split": "holdout",
+      "track": "walk_control",
+      "family": "PHYSIONET-TC",
+      "n": 26
+    },
+    {
+      "split": "test",
+      "track": "contest",
+      "family": "JP-GAMES",
+      "n": 28
+    },
+    {
+      "split": "test",
+      "track": "contest",
+      "family": "JP-JOC",
+      "n": 10
+    },
+    {
+      "split": "test",
+      "track": "contest",
+      "family": "JP-NATIONAL",
+      "n": 664
+    }
+  ]
+}

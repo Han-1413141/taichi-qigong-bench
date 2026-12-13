@@ -1,0 +1,4343 @@
+{
+  "scope": "practical",
+  "version": "0.8.0",
+  "manifest_sha256": "4a1310e7759d86cabe75df2c79742d303f0692c0fcb0d824ae60393c0c1aad46",
+  "by_split": {
+    "dev": {
+      "last": {
+        "run": "v080-dev-last",
+        "report_sha256": "88510c55734f03245ee7c060ae2563538cc6bcd7263f26fff10f2a4e3022775a",
+        "scores": {
+          "contest": {
+            "n": 446,
+            "subjects": 446,
+            "clusters": 97,
+            "status": {
+              "answered": 446
+            },
+            "coverage": 1.0,
+            "points_all": 73.957399,
+            "selective_utility": 0.479148,
+            "mae_answered": 0.152971,
+            "median_ae_answered": 0.07,
+            "bias_answered": 0.05037,
+            "spearman_answered": 0.753965,
+            "unit": "分",
+            "scale_cap": 0.5,
+            "points_ci95_cluster_bootstrap": [
+              69.4193,
+              77.8529
+            ],
+            "macro_group_points": 69.314164,
+            "n_groups": 97,
+            "group_spearman": 0.73608,
+            "valid_ranking_groups": 64
+          }
+        }
+      },
+      "fixed": {
+        "run": "v080-dev-fixed",
+        "report_sha256": "399577c196adcad0d27d5b3e6e278a6c1d251cbcddb5fb509b17cfb5a120ec31",
+        "scores": {
+          "contest": {
+            "n": 446,
+            "subjects": 446,
+            "clusters": 97,
+            "status": {
+              "answered": 446
+            },
+            "coverage": 1.0,
+            "points_all": 22.558296,
+            "selective_utility": -0.548834,
+            "mae_answered": 0.45528,
+            "median_ae_answered": 0.45,
+            "bias_answered": -0.393913,
+            "spearman_answered": null,
+            "unit": "分",
+            "scale_cap": 0.5,
+            "points_ci95_cluster_bootstrap": [
+              18.9881,
+              26.9625
+            ],
+            "macro_group_points": 25.62916,
+            "n_groups": 97,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          }
+        }
+      },
+      "mean": {
+        "run": "v080-dev-mean",
+        "report_sha256": "1823d9638b23899a1f496ed2765e0b31f0517743b5297edf3561608bcedc1cb6",
+        "scores": {
+          "contest": {
+            "n": 446,
+            "subjects": 446,
+            "clusters": 97,
+            "status": {
+              "answered": 446
+            },
+            "coverage": 1.0,
+            "points_all": 74.317265,
+            "selective_utility": 0.486345,
+            "mae_answered": 0.14935,
+            "median_ae_answered": 0.07,
+            "bias_answered": 0.056121,
+            "spearman_answered": 0.747895,
+            "unit": "分",
+            "scale_cap": 0.5,
+            "points_ci95_cluster_bootstrap": [
+              69.946,
+              78.0503
+            ],
+            "macro_group_points": 69.908107,
+            "n_groups": 97,
+            "group_spearman": 0.750754,
+            "valid_ranking_groups": 64
+          }
+        }
+      },
+      "trend": {
+        "run": "v080-dev-trend",
+        "report_sha256": "68af207a984d02e0a0b46934da5c31fcaabd80229fa22870e39c8b2c937cfb06",
+        "scores": {
+          "contest": {
+            "n": 446,
+            "subjects": 446,
+            "clusters": 97,
+            "status": {
+              "answered": 446
+            },
+            "coverage": 1.0,
+            "points_all": 72.989537,
+            "selective_utility": 0.459791,
+            "mae_answered": 0.159911,
+            "median_ae_answered": 0.08,
+            "bias_answered": 0.04322,
+            "spearman_answered": 0.745102,
+            "unit": "分",
+            "scale_cap": 0.5,
+            "points_ci95_cluster_bootstrap": [
+              68.5993,
+              76.6603
+            ],
+            "macro_group_points": 67.933809,
+            "n_groups": 97,
+            "group_spearman": 0.718971,
+            "valid_ranking_groups": 64
+          }
+        }
+      },
+      "matched": {
+        "run": "v080-dev-matched",
+        "report_sha256": "8d6e880a2cd71877424dc2dbdadf7cd2c407c40797dae6e33cb810954d857edf",
+        "scores": {
+          "contest": {
+            "n": 446,
+            "subjects": 446,
+            "clusters": 97,
+            "status": {
+              "answered": 446
+            },
+            "coverage": 1.0,
+            "points_all": 74.100897,
+            "selective_utility": 0.482018,
+            "mae_answered": 0.151771,
+            "median_ae_answered": 0.0725,
+            "bias_answered": 0.054439,
+            "spearman_answered": 0.741451,
+            "unit": "分",
+            "scale_cap": 0.5,
+            "points_ci95_cluster_bootstrap": [
+              69.7642,
+              77.8753
+            ],
+            "macro_group_points": 69.427474,
+            "n_groups": 97,
+            "group_spearman": 0.731977,
+            "valid_ranking_groups": 64
+          }
+        }
+      },
+      "selective": {
+        "run": "v080-dev-selective",
+        "report_sha256": "defa61eab7b99167f5a92329f49ae3a4b77bdc5babd5302e56027ef4941f19de",
+        "scores": {
+          "contest": {
+            "n": 446,
+            "subjects": 446,
+            "clusters": 97,
+            "status": {
+              "answered": 335,
+              "abstain": 111
+            },
+            "coverage": 0.751121,
+            "points_all": 60.964126,
+            "selective_utility": 0.468161,
+            "mae_answered": 0.103507,
+            "median_ae_answered": 0.05,
+            "bias_answered": 0.000493,
+            "spearman_answered": 0.873931,
+            "unit": "分",
+            "scale_cap": 0.5,
+            "points_ci95_cluster_bootstrap": [
+              53.7512,
+              66.5779
+            ],
+            "macro_group_points": 54.666273,
+            "n_groups": 97,
+            "group_spearman": 0.811856,
+            "valid_ranking_groups": 49
+          }
+        }
+      }
+    },
+    "test": {
+      "last": {
+        "run": "v080-test-last",
+        "report_sha256": "8be0bf831500e76f98f6640a712c0cbd14e6433b49505cdea5b6b1e27b822944",
+        "scores": {
+          "contest": {
+            "n": 702,
+            "subjects": 702,
+            "clusters": 55,
+            "status": {
+              "answered": 702
+            },
+            "coverage": 1.0,
+            "points_all": 67.864672,
+            "selective_utility": 0.357293,
+            "mae_answered": 0.175078,
+            "median_ae_answered": 0.115,
+            "bias_answered": -0.002187,
+            "spearman_answered": 0.669546,
+            "unit": "分",
+            "scale_cap": 0.5,
+            "points_ci95_cluster_bootstrap": [
+              63.4723,
+              72.1949
+            ],
+            "macro_group_points": 64.115492,
+            "n_groups": 55,
+            "group_spearman": 0.574512,
+            "valid_ranking_groups": 46
+          }
+        }
+      },
+      "fixed": {
+        "run": "v080-test-fixed",
+        "report_sha256": "077b54d50200a0144a4507fd516d2449293e109b96e9bd91f09442a6710b5c9a",
+        "scores": {
+          "contest": {
+            "n": 702,
+            "subjects": 702,
+            "clusters": 55,
+            "status": {
+              "answered": 702
+            },
+            "coverage": 1.0,
+            "points_all": 30.041311,
+            "selective_utility": -0.399174,
+            "mae_answered": 0.39042,
+            "median_ae_answered": 0.39,
+            "bias_answered": -0.311702,
+            "spearman_answered": null,
+            "unit": "分",
+            "scale_cap": 0.5,
+            "points_ci95_cluster_bootstrap": [
+              26.2027,
+              33.75
+            ],
+            "macro_group_points": 32.914627,
+            "n_groups": 55,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          }
+        }
+      },
+      "mean": {
+        "run": "v080-test-mean",
+        "report_sha256": "53e962bbeca17e3e5ee51e7efc7a035097b6525fb55c1e428e1616e892df73c5",
+        "scores": {
+          "contest": {
+            "n": 702,
+            "subjects": 702,
+            "clusters": 55,
+            "status": {
+              "answered": 702
+            },
+            "coverage": 1.0,
+            "points_all": 68.560305,
+            "selective_utility": 0.371206,
+            "mae_answered": 0.168805,
+            "median_ae_answered": 0.11,
+            "bias_answered": -0.009965,
+            "spearman_answered": 0.679037,
+            "unit": "分",
+            "scale_cap": 0.5,
+            "points_ci95_cluster_bootstrap": [
+              64.1229,
+              72.9537
+            ],
+            "macro_group_points": 63.479218,
+            "n_groups": 55,
+            "group_spearman": 0.592144,
+            "valid_ranking_groups": 46
+          }
+        }
+      },
+      "trend": {
+        "run": "v080-test-trend",
+        "report_sha256": "fea2f67015cf5af595c2e6447d4f0eec09f45db8598cf1ce8c2de6c6a931b58c",
+        "scores": {
+          "contest": {
+            "n": 702,
+            "subjects": 702,
+            "clusters": 55,
+            "status": {
+              "answered": 702
+            },
+            "coverage": 1.0,
+            "points_all": 62.024217,
+            "selective_utility": 0.240484,
+            "mae_answered": 0.215205,
+            "median_ae_answered": 0.145,
+            "bias_answered": 0.003432,
+            "spearman_answered": 0.582898,
+            "unit": "分",
+            "scale_cap": 0.5,
+            "points_ci95_cluster_bootstrap": [
+              57.2352,
+              66.828
+            ],
+            "macro_group_points": 58.742105,
+            "n_groups": 55,
+            "group_spearman": 0.509224,
+            "valid_ranking_groups": 46
+          }
+        }
+      },
+      "matched": {
+        "run": "v080-test-matched",
+        "report_sha256": "493f2109bd24c9aeec2654767c41a58e42a6f952f6ffad39e525bbe7eb447bd1",
+        "scores": {
+          "contest": {
+            "n": 702,
+            "subjects": 702,
+            "clusters": 55,
+            "status": {
+              "answered": 702
+            },
+            "coverage": 1.0,
+            "points_all": 68.639601,
+            "selective_utility": 0.372792,
+            "mae_answered": 0.168419,
+            "median_ae_answered": 0.11,
+            "bias_answered": -0.00458,
+            "spearman_answered": 0.686696,
+            "unit": "分",
+            "scale_cap": 0.5,
+            "points_ci95_cluster_bootstrap": [
+              64.0909,
+              73.1664
+            ],
+            "macro_group_points": 63.172804,
+            "n_groups": 55,
+            "group_spearman": 0.590164,
+            "valid_ranking_groups": 46
+          }
+        }
+      },
+      "selective": {
+        "run": "v080-test-selective",
+        "report_sha256": "98c2144117dbc9489b87b9ab0df6b2849f613bd688b59d7ccd14673308f19128",
+        "scores": {
+          "contest": {
+            "n": 702,
+            "subjects": 702,
+            "clusters": 55,
+            "status": {
+              "answered": 523,
+              "abstain": 179
+            },
+            "coverage": 0.745014,
+            "points_all": 52.666667,
+            "selective_utility": 0.308319,
+            "mae_answered": 0.153375,
+            "median_ae_answered": 0.105,
+            "bias_answered": 0.000946,
+            "spearman_answered": 0.724715,
+            "unit": "分",
+            "scale_cap": 0.5,
+            "points_ci95_cluster_bootstrap": [
+              46.2795,
+              58.8218
+            ],
+            "macro_group_points": 49.601523,
+            "n_groups": 55,
+            "group_spearman": 0.599134,
+            "valid_ranking_groups": 41
+          }
+        }
+      }
+    },
+    "holdout": {
+      "last": {
+        "run": "v080-holdout-last",
+        "report_sha256": "df2059e2d664673c156f4f0394ad047aeccca6cec460d7be305fd806a2acd033",
+        "scores": {
+          "contest": {
+            "n": 705,
+            "subjects": 705,
+            "clusters": 305,
+            "status": {
+              "answered": 705
+            },
+            "coverage": 1.0,
+            "points_all": 53.199716,
+            "selective_utility": 0.063994,
+            "mae_answered": 0.309111,
+            "median_ae_answered": 0.207,
+            "bias_answered": -0.068628,
+            "spearman_answered": 0.771746,
+            "unit": "分",
+            "scale_cap": 0.5,
+            "points_ci95_cluster_bootstrap": [
+              47.9466,
+              57.9302
+            ],
+            "macro_group_points": 46.972138,
+            "n_groups": 305,
+            "group_spearman": 0.487521,
+            "valid_ranking_groups": 79
+          },
+          "dpsi": {
+            "n": 9,
+            "subjects": 9,
+            "clusters": 9,
+            "status": {
+              "answered": 9
+            },
+            "coverage": 1.0,
+            "points_all": 39.037778,
+            "selective_utility": -0.219244,
+            "mae_answered": 0.079544,
+            "median_ae_answered": 0.05414,
+            "bias_answered": 0.079544,
+            "spearman_answered": null,
+            "unit": "无量纲",
+            "scale_cap": 0.1,
+            "points_ci95_cluster_bootstrap": [
+              18.3644,
+              60.6433
+            ],
+            "macro_group_points": 39.037778,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "duel_rank": {
+            "n": 11,
+            "subjects": 11,
+            "clusters": 10,
+            "status": {
+              "answered": 11
+            },
+            "coverage": 1.0,
+            "points_all": 72.727273,
+            "selective_utility": 0.454545,
+            "mae_answered": 0.272727,
+            "median_ae_answered": 0.0,
+            "bias_answered": 0.090909,
+            "spearman_answered": 0.448543,
+            "exact_all": 0.727273,
+            "exact_answered": 0.727273,
+            "chance_exact_full_coverage": 0.5,
+            "normalized_mae_answered": 0.272727,
+            "balanced_accuracy_all": 0.716667,
+            "unit": "名",
+            "scale_cap": "field_size_minus_one",
+            "points_ci95_cluster_bootstrap": [
+              41.6667,
+              100.0
+            ],
+            "macro_group_points": 80.0,
+            "n_groups": 10,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "expert_class": {
+            "n": 30,
+            "subjects": 30,
+            "clusters": 30,
+            "status": {
+              "answered": 30
+            },
+            "coverage": 1.0,
+            "points_all": 73.333333,
+            "selective_utility": 0.466667,
+            "mae_answered": 0.266667,
+            "median_ae_answered": 0.0,
+            "bias_answered": -0.2,
+            "spearman_answered": 0.402147,
+            "confusion_all": {
+              "0": {
+                "0": 18,
+                "1": 1
+              },
+              "1": {
+                "0": 7,
+                "1": 4
+              }
+            },
+            "accuracy_all": 0.733333,
+            "balanced_accuracy_all": 0.655502,
+            "unit": "类别编码",
+            "scale_cap": 1,
+            "points_ci95_cluster_bootstrap": [
+              56.6667,
+              90.0
+            ],
+            "macro_group_points": 77.777778,
+            "n_groups": 2,
+            "group_spearman": 0.498061,
+            "valid_ranking_groups": 2
+          },
+          "finger_distance": {
+            "n": 30,
+            "subjects": 30,
+            "clusters": 30,
+            "status": {
+              "answered": 30
+            },
+            "coverage": 1.0,
+            "points_all": 25.106667,
+            "selective_utility": -0.497867,
+            "mae_answered": 8.646667,
+            "median_ae_answered": 6.915,
+            "bias_answered": 8.646667,
+            "spearman_answered": 0.603627,
+            "unit": "厘米",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              17.2467,
+              33.6867
+            ],
+            "macro_group_points": 25.106667,
+            "n_groups": 1,
+            "group_spearman": 0.603627,
+            "valid_ranking_groups": 1
+          },
+          "finger_distance_control": {
+            "n": 30,
+            "subjects": 30,
+            "clusters": 30,
+            "status": {
+              "answered": 30
+            },
+            "coverage": 1.0,
+            "points_all": 48.356667,
+            "selective_utility": -0.032867,
+            "mae_answered": 5.366667,
+            "median_ae_answered": 4.525,
+            "bias_answered": 5.366667,
+            "spearman_answered": 0.800756,
+            "unit": "厘米",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              38.37,
+              57.1
+            ],
+            "macro_group_points": 48.356667,
+            "n_groups": 1,
+            "group_spearman": 0.800756,
+            "valid_ranking_groups": 1
+          },
+          "fitness_index": {
+            "n": 71,
+            "subjects": 71,
+            "clusters": 71,
+            "status": {
+              "answered": 71
+            },
+            "coverage": 1.0,
+            "points_all": 54.957325,
+            "selective_utility": 0.099147,
+            "mae_answered": 32.918025,
+            "median_ae_answered": 28.462448,
+            "bias_answered": -18.185723,
+            "spearman_answered": null,
+            "unit": "标准分之和",
+            "scale_cap": 70,
+            "points_ci95_cluster_bootstrap": [
+              47.3997,
+              62.0469
+            ],
+            "macro_group_points": 54.819169,
+            "n_groups": 2,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "grip": {
+            "n": 24,
+            "subjects": 24,
+            "clusters": 24,
+            "status": {
+              "answered": 24
+            },
+            "coverage": 1.0,
+            "points_all": 69.375,
+            "selective_utility": 0.3875,
+            "mae_answered": 3.0625,
+            "median_ae_answered": 3.05,
+            "bias_answered": -3.0625,
+            "spearman_answered": 0.918825,
+            "unit": "千克",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              66.5,
+              72.375
+            ],
+            "macro_group_points": 69.375,
+            "n_groups": 1,
+            "group_spearman": 0.918825,
+            "valid_ranking_groups": 1
+          },
+          "grip_control": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 85.076923,
+            "selective_utility": 0.701538,
+            "mae_answered": 1.492308,
+            "median_ae_answered": 1.4,
+            "bias_answered": -0.269231,
+            "spearman_answered": 0.813078,
+            "unit": "千克",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              80.8077,
+              88.8462
+            ],
+            "macro_group_points": 85.076923,
+            "n_groups": 1,
+            "group_spearman": 0.813078,
+            "valid_ranking_groups": 1
+          },
+          "grip_sum_lb": {
+            "n": 43,
+            "subjects": 43,
+            "clusters": 43,
+            "status": {
+              "answered": 43
+            },
+            "coverage": 1.0,
+            "points_all": 71.453488,
+            "selective_utility": 0.42907,
+            "mae_answered": 11.418605,
+            "median_ae_answered": 9.0,
+            "bias_answered": -5.372093,
+            "spearman_answered": 0.902328,
+            "unit": "磅",
+            "scale_cap": 40,
+            "points_ci95_cluster_bootstrap": [
+              64.4186,
+              77.5
+            ],
+            "macro_group_points": 71.453488,
+            "n_groups": 1,
+            "group_spearman": 0.902328,
+            "valid_ranking_groups": 1
+          },
+          "grip_sum_lb_control": {
+            "n": 36,
+            "subjects": 36,
+            "clusters": 36,
+            "status": {
+              "answered": 36
+            },
+            "coverage": 1.0,
+            "points_all": 72.5,
+            "selective_utility": 0.45,
+            "mae_answered": 11.722222,
+            "median_ae_answered": 8.0,
+            "bias_answered": -6.0,
+            "spearman_answered": 0.82495,
+            "unit": "磅",
+            "scale_cap": 40,
+            "points_ci95_cluster_bootstrap": [
+              64.0278,
+              80.0
+            ],
+            "macro_group_points": 72.5,
+            "n_groups": 1,
+            "group_spearman": 0.82495,
+            "valid_ranking_groups": 1
+          },
+          "oxygen": {
+            "n": 14,
+            "subjects": 14,
+            "clusters": 14,
+            "status": {
+              "answered": 14
+            },
+            "coverage": 1.0,
+            "points_all": 91.92,
+            "selective_utility": 0.8384,
+            "mae_answered": 40.4,
+            "median_ae_answered": 29.0,
+            "bias_answered": -27.4,
+            "spearman_answered": 0.980176,
+            "unit": "毫升/分钟",
+            "scale_cap": 500,
+            "points_ci95_cluster_bootstrap": [
+              88.4114,
+              94.9
+            ],
+            "macro_group_points": 91.92,
+            "n_groups": 1,
+            "group_spearman": 0.980176,
+            "valid_ranking_groups": 1
+          },
+          "oxygen_control": {
+            "n": 31,
+            "subjects": 31,
+            "clusters": 31,
+            "status": {
+              "answered": 31
+            },
+            "coverage": 1.0,
+            "points_all": 82.158065,
+            "selective_utility": 0.643161,
+            "mae_answered": 89.209677,
+            "median_ae_answered": 50.0,
+            "bias_answered": -70.596774,
+            "spearman_answered": 0.968542,
+            "unit": "毫升/分钟",
+            "scale_cap": 500,
+            "points_ci95_cluster_bootstrap": [
+              73.2355,
+              89.6161
+            ],
+            "macro_group_points": 81.832917,
+            "n_groups": 2,
+            "group_spearman": 0.94478,
+            "valid_ranking_groups": 2
+          },
+          "qg_hr": {
+            "n": 32,
+            "subjects": 32,
+            "clusters": 32,
+            "status": {
+              "answered": 32
+            },
+            "coverage": 1.0,
+            "points_all": 85.609375,
+            "selective_utility": 0.712188,
+            "mae_answered": 2.878125,
+            "median_ae_answered": 2.435,
+            "bias_answered": -1.920625,
+            "spearman_answered": 0.91239,
+            "unit": "次/分",
+            "scale_cap": 20,
+            "points_ci95_cluster_bootstrap": [
+              81.3688,
+              89.3922
+            ],
+            "macro_group_points": 85.609375,
+            "n_groups": 1,
+            "group_spearman": 0.91239,
+            "valid_ranking_groups": 1
+          },
+          "rank": {
+            "n": 41,
+            "subjects": 41,
+            "clusters": 23,
+            "status": {
+              "answered": 41
+            },
+            "coverage": 1.0,
+            "points_all": 70.121951,
+            "selective_utility": 0.402439,
+            "mae_answered": 1.073171,
+            "median_ae_answered": 1.0,
+            "bias_answered": 0.04878,
+            "spearman_answered": 0.530646,
+            "exact_all": 0.341463,
+            "exact_answered": 0.341463,
+            "within_one_all": 0.731707,
+            "chance_exact_full_coverage": 0.22921,
+            "normalized_mae_answered": 0.29878,
+            "unit": "名",
+            "scale_cap": "field_size_minus_one",
+            "points_ci95_cluster_bootstrap": [
+              61.2917,
+              78.9524
+            ],
+            "macro_group_points": 68.695652,
+            "n_groups": 23,
+            "group_spearman": 0.674713,
+            "valid_ranking_groups": 6
+          },
+          "round_rank": {
+            "n": 101,
+            "subjects": 101,
+            "clusters": 22,
+            "status": {
+              "answered": 101
+            },
+            "coverage": 1.0,
+            "points_all": 83.87553,
+            "selective_utility": 0.677511,
+            "mae_answered": 1.128713,
+            "median_ae_answered": 1.0,
+            "bias_answered": 0.0,
+            "spearman_answered": 0.747744,
+            "exact_all": 0.316832,
+            "exact_answered": 0.316832,
+            "within_one_all": 0.722772,
+            "chance_exact_full_coverage": 0.125,
+            "normalized_mae_answered": 0.161245,
+            "unit": "名",
+            "scale_cap": "field_size_minus_one",
+            "points_ci95_cluster_bootstrap": [
+              80.3571,
+              86.9388
+            ],
+            "macro_group_points": 83.634818,
+            "n_groups": 22,
+            "group_spearman": 0.731349,
+            "valid_ranking_groups": 12
+          },
+          "seated_walk": {
+            "n": 73,
+            "subjects": 73,
+            "clusters": 73,
+            "status": {
+              "answered": 73
+            },
+            "coverage": 1.0,
+            "points_all": 70.194064,
+            "selective_utility": 0.403881,
+            "mae_answered": 35.767123,
+            "median_ae_answered": 34.0,
+            "bias_answered": 12.369863,
+            "spearman_answered": null,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              66.4155,
+              74.0525
+            ],
+            "macro_group_points": 70.194064,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "seated_walk_control": {
+            "n": 78,
+            "subjects": 78,
+            "clusters": 78,
+            "status": {
+              "answered": 78
+            },
+            "coverage": 1.0,
+            "points_all": 62.948718,
+            "selective_utility": 0.258974,
+            "mae_answered": 44.461538,
+            "median_ae_answered": 44.0,
+            "bias_answered": 27.820513,
+            "spearman_answered": null,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              58.2692,
+              68.0876
+            ],
+            "macro_group_points": 62.948718,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "teacher": {
+            "n": 12,
+            "subjects": 12,
+            "clusters": 12,
+            "status": {
+              "answered": 12
+            },
+            "coverage": 1.0,
+            "points_all": 49.441125,
+            "selective_utility": -0.011177,
+            "mae_answered": 1.532482,
+            "median_ae_answered": 1.367903,
+            "bias_answered": 1.291583,
+            "spearman_answered": 0.48951,
+            "unit": "分",
+            "scale_cap": 3,
+            "points_ci95_cluster_bootstrap": [
+              32.2656,
+              66.5582
+            ],
+            "macro_group_points": 49.441125,
+            "n_groups": 1,
+            "group_spearman": 0.48951,
+            "valid_ranking_groups": 1
+          },
+          "tug": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 68.641026,
+            "selective_utility": 0.372821,
+            "mae_answered": 0.940769,
+            "median_ae_answered": 0.953334,
+            "bias_answered": 0.940769,
+            "spearman_answered": 0.84547,
+            "unit": "秒",
+            "scale_cap": 3,
+            "points_ci95_cluster_bootstrap": [
+              67.1368,
+              70.1966
+            ],
+            "macro_group_points": 68.641026,
+            "n_groups": 1,
+            "group_spearman": 0.84547,
+            "valid_ranking_groups": 1
+          },
+          "tug_control": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 87.615386,
+            "selective_utility": 0.752308,
+            "mae_answered": 0.371538,
+            "median_ae_answered": 0.361667,
+            "bias_answered": 0.371538,
+            "spearman_answered": 0.918605,
+            "unit": "秒",
+            "scale_cap": 3,
+            "points_ci95_cluster_bootstrap": [
+              85.8718,
+              89.3462
+            ],
+            "macro_group_points": 87.615386,
+            "n_groups": 1,
+            "group_spearman": 0.918605,
+            "valid_ranking_groups": 1
+          },
+          "walk": {
+            "n": 23,
+            "subjects": 23,
+            "clusters": 23,
+            "status": {
+              "answered": 23
+            },
+            "coverage": 1.0,
+            "points_all": 63.767391,
+            "selective_utility": 0.275348,
+            "mae_answered": 46.862174,
+            "median_ae_answered": 39.06,
+            "bias_answered": 1.416957,
+            "spearman_answered": 0.744681,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              52.4917,
+              75.0884
+            ],
+            "macro_group_points": 63.767391,
+            "n_groups": 1,
+            "group_spearman": 0.744681,
+            "valid_ranking_groups": 1
+          },
+          "walk6": {
+            "n": 54,
+            "subjects": 54,
+            "clusters": 54,
+            "status": {
+              "answered": 54
+            },
+            "coverage": 1.0,
+            "points_all": 59.274691,
+            "selective_utility": 0.185494,
+            "mae_answered": 51.555556,
+            "median_ae_answered": 31.0,
+            "bias_answered": -43.074074,
+            "spearman_answered": 0.426691,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              49.4599,
+              68.7037
+            ],
+            "macro_group_points": 59.274691,
+            "n_groups": 2,
+            "group_spearman": 0.499685,
+            "valid_ranking_groups": 2
+          },
+          "walk6_control": {
+            "n": 27,
+            "subjects": 27,
+            "clusters": 27,
+            "status": {
+              "answered": 27
+            },
+            "coverage": 1.0,
+            "points_all": 93.703704,
+            "selective_utility": 0.874074,
+            "mae_answered": 7.555556,
+            "median_ae_answered": 6.0,
+            "bias_answered": 2.37037,
+            "spearman_answered": 0.976609,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              91.9753,
+              95.3086
+            ],
+            "macro_group_points": 93.703704,
+            "n_groups": 1,
+            "group_spearman": 0.976609,
+            "valid_ranking_groups": 1
+          },
+          "walk_control": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 57.793269,
+            "selective_utility": 0.155865,
+            "mae_answered": 53.755385,
+            "median_ae_answered": 48.685,
+            "bias_answered": 23.05,
+            "spearman_answered": 0.813333,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              45.2468,
+              69.7949
+            ],
+            "macro_group_points": 57.793269,
+            "n_groups": 1,
+            "group_spearman": 0.813333,
+            "valid_ranking_groups": 1
+          }
+        }
+      },
+      "fixed": {
+        "run": "v080-holdout-fixed",
+        "report_sha256": "84fd826b1e5316de9f0e40939deb939560ac23ea51e7debe2bdf4c98d6908a48",
+        "scores": {
+          "contest": {
+            "n": 705,
+            "subjects": 705,
+            "clusters": 305,
+            "status": {
+              "answered": 705
+            },
+            "coverage": 1.0,
+            "points_all": 11.342979,
+            "selective_utility": -0.77314,
+            "mae_answered": 0.854289,
+            "median_ae_answered": 0.88,
+            "bias_answered": -0.750411,
+            "spearman_answered": null,
+            "unit": "分",
+            "scale_cap": 0.5,
+            "points_ci95_cluster_bootstrap": [
+              9.1075,
+              13.9561
+            ],
+            "macro_group_points": 15.005537,
+            "n_groups": 305,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "dpsi": {
+            "n": 9,
+            "subjects": 9,
+            "clusters": 9,
+            "status": {
+              "answered": 9
+            },
+            "coverage": 1.0,
+            "points_all": 39.037778,
+            "selective_utility": -0.219244,
+            "mae_answered": 0.079544,
+            "median_ae_answered": 0.05414,
+            "bias_answered": 0.079544,
+            "spearman_answered": null,
+            "unit": "无量纲",
+            "scale_cap": 0.1,
+            "points_ci95_cluster_bootstrap": [
+              18.3644,
+              60.6433
+            ],
+            "macro_group_points": 39.037778,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "duel_rank": {
+            "n": 11,
+            "subjects": 11,
+            "clusters": 10,
+            "status": {
+              "answered": 11
+            },
+            "coverage": 1.0,
+            "points_all": 45.454545,
+            "selective_utility": -0.090909,
+            "mae_answered": 0.545455,
+            "median_ae_answered": 1.0,
+            "bias_answered": -0.545455,
+            "spearman_answered": null,
+            "exact_all": 0.454545,
+            "exact_answered": 0.454545,
+            "chance_exact_full_coverage": 0.5,
+            "normalized_mae_answered": 0.545455,
+            "balanced_accuracy_all": 0.5,
+            "unit": "名",
+            "scale_cap": "field_size_minus_one",
+            "points_ci95_cluster_bootstrap": [
+              18.1818,
+              72.7273
+            ],
+            "macro_group_points": 45.0,
+            "n_groups": 10,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "expert_class": {
+            "n": 30,
+            "subjects": 30,
+            "clusters": 30,
+            "status": {
+              "answered": 30
+            },
+            "coverage": 1.0,
+            "points_all": 63.333333,
+            "selective_utility": 0.266667,
+            "mae_answered": 0.366667,
+            "median_ae_answered": 0.0,
+            "bias_answered": -0.366667,
+            "spearman_answered": null,
+            "confusion_all": {
+              "0": {
+                "0": 19
+              },
+              "1": {
+                "0": 11
+              }
+            },
+            "accuracy_all": 0.633333,
+            "balanced_accuracy_all": 0.5,
+            "unit": "类别编码",
+            "scale_cap": 1,
+            "points_ci95_cluster_bootstrap": [
+              46.6667,
+              80.0
+            ],
+            "macro_group_points": 64.285714,
+            "n_groups": 2,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "finger_distance": {
+            "n": 30,
+            "subjects": 30,
+            "clusters": 30,
+            "status": {
+              "answered": 30
+            },
+            "coverage": 1.0,
+            "points_all": 65.97,
+            "selective_utility": 0.3194,
+            "mae_answered": 3.403,
+            "median_ae_answered": 3.155,
+            "bias_answered": 3.257,
+            "spearman_answered": null,
+            "unit": "厘米",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              57.29,
+              73.42
+            ],
+            "macro_group_points": 65.97,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "finger_distance_control": {
+            "n": 30,
+            "subjects": 30,
+            "clusters": 30,
+            "status": {
+              "answered": 30
+            },
+            "coverage": 1.0,
+            "points_all": 69.586667,
+            "selective_utility": 0.391733,
+            "mae_answered": 3.041333,
+            "median_ae_answered": 2.54,
+            "bias_answered": -0.153333,
+            "spearman_answered": null,
+            "unit": "厘米",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              62.4633,
+              76.4067
+            ],
+            "macro_group_points": 69.586667,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "fitness_index": {
+            "n": 71,
+            "subjects": 71,
+            "clusters": 71,
+            "status": {
+              "answered": 71
+            },
+            "coverage": 1.0,
+            "points_all": 54.957325,
+            "selective_utility": 0.099147,
+            "mae_answered": 32.918025,
+            "median_ae_answered": 28.462448,
+            "bias_answered": -18.185723,
+            "spearman_answered": null,
+            "unit": "标准分之和",
+            "scale_cap": 70,
+            "points_ci95_cluster_bootstrap": [
+              47.3997,
+              62.0469
+            ],
+            "macro_group_points": 54.819169,
+            "n_groups": 2,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "grip": {
+            "n": 24,
+            "subjects": 24,
+            "clusters": 24,
+            "status": {
+              "answered": 24
+            },
+            "coverage": 1.0,
+            "points_all": 50.583333,
+            "selective_utility": 0.011667,
+            "mae_answered": 5.125,
+            "median_ae_answered": 4.2,
+            "bias_answered": -4.9,
+            "spearman_answered": null,
+            "unit": "千克",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              40.2083,
+              60.0
+            ],
+            "macro_group_points": 50.583333,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "grip_control": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 67.269231,
+            "selective_utility": 0.345385,
+            "mae_answered": 3.273077,
+            "median_ae_answered": 2.85,
+            "bias_answered": -2.426923,
+            "spearman_answered": null,
+            "unit": "千克",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              60.3462,
+              74.7308
+            ],
+            "macro_group_points": 67.269231,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "grip_sum_lb": {
+            "n": 43,
+            "subjects": 43,
+            "clusters": 43,
+            "status": {
+              "answered": 43
+            },
+            "coverage": 1.0,
+            "points_all": 41.104651,
+            "selective_utility": -0.177907,
+            "mae_answered": 30.813953,
+            "median_ae_answered": 25.0,
+            "bias_answered": -26.72093,
+            "spearman_answered": null,
+            "unit": "磅",
+            "scale_cap": 40,
+            "points_ci95_cluster_bootstrap": [
+              31.2209,
+              51.4535
+            ],
+            "macro_group_points": 41.104651,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "grip_sum_lb_control": {
+            "n": 36,
+            "subjects": 36,
+            "clusters": 36,
+            "status": {
+              "answered": 36
+            },
+            "coverage": 1.0,
+            "points_all": 45.138889,
+            "selective_utility": -0.097222,
+            "mae_answered": 32.416667,
+            "median_ae_answered": 19.0,
+            "bias_answered": -19.972222,
+            "spearman_answered": null,
+            "unit": "磅",
+            "scale_cap": 40,
+            "points_ci95_cluster_bootstrap": [
+              34.5833,
+              57.0833
+            ],
+            "macro_group_points": 45.138889,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "oxygen": {
+            "n": 14,
+            "subjects": 14,
+            "clusters": 14,
+            "status": {
+              "answered": 14
+            },
+            "coverage": 1.0,
+            "points_all": 33.58,
+            "selective_utility": -0.3284,
+            "mae_answered": 372.457143,
+            "median_ae_answered": 332.5,
+            "bias_answered": 191.028571,
+            "spearman_answered": null,
+            "unit": "毫升/分钟",
+            "scale_cap": 500,
+            "points_ci95_cluster_bootstrap": [
+              17.5,
+              50.2943
+            ],
+            "macro_group_points": 33.58,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "oxygen_control": {
+            "n": 31,
+            "subjects": 31,
+            "clusters": 31,
+            "status": {
+              "answered": 31
+            },
+            "coverage": 1.0,
+            "points_all": 39.909677,
+            "selective_utility": -0.201806,
+            "mae_answered": 398.919355,
+            "median_ae_answered": 270.0,
+            "bias_answered": -118.887097,
+            "spearman_answered": null,
+            "unit": "毫升/分钟",
+            "scale_cap": 500,
+            "points_ci95_cluster_bootstrap": [
+              29.1355,
+              51.4452
+            ],
+            "macro_group_points": 39.749583,
+            "n_groups": 2,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "qg_hr": {
+            "n": 32,
+            "subjects": 32,
+            "clusters": 32,
+            "status": {
+              "answered": 32
+            },
+            "coverage": 1.0,
+            "points_all": 65.9625,
+            "selective_utility": 0.31925,
+            "mae_answered": 6.920625,
+            "median_ae_answered": 4.49,
+            "bias_answered": -1.775625,
+            "spearman_answered": null,
+            "unit": "次/分",
+            "scale_cap": 20,
+            "points_ci95_cluster_bootstrap": [
+              55.5484,
+              76.1125
+            ],
+            "macro_group_points": 65.9625,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "rank": {
+            "n": 41,
+            "subjects": 41,
+            "clusters": 23,
+            "status": {
+              "answered": 41
+            },
+            "coverage": 1.0,
+            "points_all": 70.226481,
+            "selective_utility": 0.40453,
+            "mae_answered": 1.073171,
+            "median_ae_answered": 1.0,
+            "bias_answered": -0.243902,
+            "spearman_answered": 0.409818,
+            "exact_all": 0.268293,
+            "exact_answered": 0.268293,
+            "within_one_all": 0.731707,
+            "chance_exact_full_coverage": 0.22921,
+            "normalized_mae_answered": 0.297735,
+            "unit": "名",
+            "scale_cap": "field_size_minus_one",
+            "points_ci95_cluster_bootstrap": [
+              65.2159,
+              75.2265
+            ],
+            "macro_group_points": 69.792961,
+            "n_groups": 23,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "round_rank": {
+            "n": 101,
+            "subjects": 101,
+            "clusters": 22,
+            "status": {
+              "answered": 101
+            },
+            "coverage": 1.0,
+            "points_all": 70.438472,
+            "selective_utility": 0.408769,
+            "mae_answered": 2.069307,
+            "median_ae_answered": 2.0,
+            "bias_answered": -0.584158,
+            "spearman_answered": null,
+            "exact_all": 0.108911,
+            "exact_answered": 0.108911,
+            "within_one_all": 0.336634,
+            "chance_exact_full_coverage": 0.125,
+            "normalized_mae_answered": 0.295615,
+            "unit": "名",
+            "scale_cap": "field_size_minus_one",
+            "points_ci95_cluster_bootstrap": [
+              68.8172,
+              71.6883
+            ],
+            "macro_group_points": 69.619666,
+            "n_groups": 22,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "seated_walk": {
+            "n": 73,
+            "subjects": 73,
+            "clusters": 73,
+            "status": {
+              "answered": 73
+            },
+            "coverage": 1.0,
+            "points_all": 70.194064,
+            "selective_utility": 0.403881,
+            "mae_answered": 35.767123,
+            "median_ae_answered": 34.0,
+            "bias_answered": 12.369863,
+            "spearman_answered": null,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              66.4155,
+              74.0525
+            ],
+            "macro_group_points": 70.194064,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "seated_walk_control": {
+            "n": 78,
+            "subjects": 78,
+            "clusters": 78,
+            "status": {
+              "answered": 78
+            },
+            "coverage": 1.0,
+            "points_all": 62.948718,
+            "selective_utility": 0.258974,
+            "mae_answered": 44.461538,
+            "median_ae_answered": 44.0,
+            "bias_answered": 27.820513,
+            "spearman_answered": null,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              58.2692,
+              68.0876
+            ],
+            "macro_group_points": 62.948718,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "teacher": {
+            "n": 12,
+            "subjects": 12,
+            "clusters": 12,
+            "status": {
+              "answered": 12
+            },
+            "coverage": 1.0,
+            "points_all": 29.833333,
+            "selective_utility": -0.403333,
+            "mae_answered": 2.458333,
+            "median_ae_answered": 2.33,
+            "bias_answered": -2.453333,
+            "spearman_answered": null,
+            "unit": "分",
+            "scale_cap": 3,
+            "points_ci95_cluster_bootstrap": [
+              12.5556,
+              48.4444
+            ],
+            "macro_group_points": 29.833333,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "tug": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 75.521368,
+            "selective_utility": 0.510427,
+            "mae_answered": 0.734359,
+            "median_ae_answered": 0.756667,
+            "bias_answered": 0.734359,
+            "spearman_answered": null,
+            "unit": "秒",
+            "scale_cap": 3,
+            "points_ci95_cluster_bootstrap": [
+              71.3462,
+              79.5983
+            ],
+            "macro_group_points": 75.521368,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "tug_control": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 91.213675,
+            "selective_utility": 0.824274,
+            "mae_answered": 0.26359,
+            "median_ae_answered": 0.145,
+            "bias_answered": 0.111538,
+            "spearman_answered": null,
+            "unit": "秒",
+            "scale_cap": 3,
+            "points_ci95_cluster_bootstrap": [
+              88.0214,
+              93.9957
+            ],
+            "macro_group_points": 91.213675,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "walk": {
+            "n": 23,
+            "subjects": 23,
+            "clusters": 23,
+            "status": {
+              "answered": 23
+            },
+            "coverage": 1.0,
+            "points_all": 28.856159,
+            "selective_utility": -0.422877,
+            "mae_answered": 104.597826,
+            "median_ae_answered": 89.83,
+            "bias_answered": -60.435217,
+            "spearman_answered": null,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              18.2167,
+              40.1942
+            ],
+            "macro_group_points": 28.856159,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "walk6": {
+            "n": 54,
+            "subjects": 54,
+            "clusters": 54,
+            "status": {
+              "answered": 54
+            },
+            "coverage": 1.0,
+            "points_all": 50.401235,
+            "selective_utility": 0.008025,
+            "mae_answered": 63.12963,
+            "median_ae_answered": 47.0,
+            "bias_answered": -45.203704,
+            "spearman_answered": null,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              42.1142,
+              57.9475
+            ],
+            "macro_group_points": 50.401235,
+            "n_groups": 2,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "walk6_control": {
+            "n": 27,
+            "subjects": 27,
+            "clusters": 27,
+            "status": {
+              "answered": 27
+            },
+            "coverage": 1.0,
+            "points_all": 64.753086,
+            "selective_utility": 0.295062,
+            "mae_answered": 42.296296,
+            "median_ae_answered": 32.0,
+            "bias_answered": 6.518519,
+            "spearman_answered": null,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              54.4753,
+              74.5679
+            ],
+            "macro_group_points": 64.753086,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "walk_control": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 28.506731,
+            "selective_utility": -0.429865,
+            "mae_answered": 107.546923,
+            "median_ae_answered": 117.895,
+            "bias_answered": -69.546154,
+            "spearman_answered": null,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              15.7433,
+              43.1212
+            ],
+            "macro_group_points": 28.506731,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          }
+        }
+      },
+      "mean": {
+        "run": "v080-holdout-mean",
+        "report_sha256": "7d53df0039f4481b51683e9be0b415253aaa934dd824d0cc66059f6660db3b6f",
+        "scores": {
+          "contest": {
+            "n": 705,
+            "subjects": 705,
+            "clusters": 305,
+            "status": {
+              "answered": 705
+            },
+            "coverage": 1.0,
+            "points_all": 54.773971,
+            "selective_utility": 0.095479,
+            "mae_answered": 0.298446,
+            "median_ae_answered": 0.18,
+            "bias_answered": -0.074378,
+            "spearman_answered": 0.77466,
+            "unit": "分",
+            "scale_cap": 0.5,
+            "points_ci95_cluster_bootstrap": [
+              49.7295,
+              59.4546
+            ],
+            "macro_group_points": 47.966966,
+            "n_groups": 305,
+            "group_spearman": 0.443876,
+            "valid_ranking_groups": 76
+          },
+          "dpsi": {
+            "n": 9,
+            "subjects": 9,
+            "clusters": 9,
+            "status": {
+              "answered": 9
+            },
+            "coverage": 1.0,
+            "points_all": 39.037778,
+            "selective_utility": -0.219244,
+            "mae_answered": 0.079544,
+            "median_ae_answered": 0.05414,
+            "bias_answered": 0.079544,
+            "spearman_answered": null,
+            "unit": "无量纲",
+            "scale_cap": 0.1,
+            "points_ci95_cluster_bootstrap": [
+              18.3644,
+              60.6433
+            ],
+            "macro_group_points": 39.037778,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "duel_rank": {
+            "n": 11,
+            "subjects": 11,
+            "clusters": 10,
+            "status": {
+              "answered": 11
+            },
+            "coverage": 1.0,
+            "points_all": 72.727273,
+            "selective_utility": 0.454545,
+            "mae_answered": 0.272727,
+            "median_ae_answered": 0.0,
+            "bias_answered": 0.090909,
+            "spearman_answered": 0.448543,
+            "exact_all": 0.727273,
+            "exact_answered": 0.727273,
+            "chance_exact_full_coverage": 0.5,
+            "normalized_mae_answered": 0.272727,
+            "balanced_accuracy_all": 0.716667,
+            "unit": "名",
+            "scale_cap": "field_size_minus_one",
+            "points_ci95_cluster_bootstrap": [
+              41.6667,
+              100.0
+            ],
+            "macro_group_points": 80.0,
+            "n_groups": 10,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "expert_class": {
+            "n": 30,
+            "subjects": 30,
+            "clusters": 30,
+            "status": {
+              "answered": 30
+            },
+            "coverage": 1.0,
+            "points_all": 73.333333,
+            "selective_utility": 0.466667,
+            "mae_answered": 0.266667,
+            "median_ae_answered": 0.0,
+            "bias_answered": -0.2,
+            "spearman_answered": 0.402147,
+            "confusion_all": {
+              "0": {
+                "0": 18,
+                "1": 1
+              },
+              "1": {
+                "0": 7,
+                "1": 4
+              }
+            },
+            "accuracy_all": 0.733333,
+            "balanced_accuracy_all": 0.655502,
+            "unit": "类别编码",
+            "scale_cap": 1,
+            "points_ci95_cluster_bootstrap": [
+              56.6667,
+              90.0
+            ],
+            "macro_group_points": 77.777778,
+            "n_groups": 2,
+            "group_spearman": 0.498061,
+            "valid_ranking_groups": 2
+          },
+          "finger_distance": {
+            "n": 30,
+            "subjects": 30,
+            "clusters": 30,
+            "status": {
+              "answered": 30
+            },
+            "coverage": 1.0,
+            "points_all": 25.106667,
+            "selective_utility": -0.497867,
+            "mae_answered": 8.646667,
+            "median_ae_answered": 6.915,
+            "bias_answered": 8.646667,
+            "spearman_answered": 0.603627,
+            "unit": "厘米",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              17.2467,
+              33.6867
+            ],
+            "macro_group_points": 25.106667,
+            "n_groups": 1,
+            "group_spearman": 0.603627,
+            "valid_ranking_groups": 1
+          },
+          "finger_distance_control": {
+            "n": 30,
+            "subjects": 30,
+            "clusters": 30,
+            "status": {
+              "answered": 30
+            },
+            "coverage": 1.0,
+            "points_all": 48.356667,
+            "selective_utility": -0.032867,
+            "mae_answered": 5.366667,
+            "median_ae_answered": 4.525,
+            "bias_answered": 5.366667,
+            "spearman_answered": 0.800756,
+            "unit": "厘米",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              38.37,
+              57.1
+            ],
+            "macro_group_points": 48.356667,
+            "n_groups": 1,
+            "group_spearman": 0.800756,
+            "valid_ranking_groups": 1
+          },
+          "fitness_index": {
+            "n": 71,
+            "subjects": 71,
+            "clusters": 71,
+            "status": {
+              "answered": 71
+            },
+            "coverage": 1.0,
+            "points_all": 54.957325,
+            "selective_utility": 0.099147,
+            "mae_answered": 32.918025,
+            "median_ae_answered": 28.462448,
+            "bias_answered": -18.185723,
+            "spearman_answered": null,
+            "unit": "标准分之和",
+            "scale_cap": 70,
+            "points_ci95_cluster_bootstrap": [
+              47.3997,
+              62.0469
+            ],
+            "macro_group_points": 54.819169,
+            "n_groups": 2,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "grip": {
+            "n": 24,
+            "subjects": 24,
+            "clusters": 24,
+            "status": {
+              "answered": 24
+            },
+            "coverage": 1.0,
+            "points_all": 69.375,
+            "selective_utility": 0.3875,
+            "mae_answered": 3.0625,
+            "median_ae_answered": 3.05,
+            "bias_answered": -3.0625,
+            "spearman_answered": 0.918825,
+            "unit": "千克",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              66.5,
+              72.375
+            ],
+            "macro_group_points": 69.375,
+            "n_groups": 1,
+            "group_spearman": 0.918825,
+            "valid_ranking_groups": 1
+          },
+          "grip_control": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 85.076923,
+            "selective_utility": 0.701538,
+            "mae_answered": 1.492308,
+            "median_ae_answered": 1.4,
+            "bias_answered": -0.269231,
+            "spearman_answered": 0.813078,
+            "unit": "千克",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              80.8077,
+              88.8462
+            ],
+            "macro_group_points": 85.076923,
+            "n_groups": 1,
+            "group_spearman": 0.813078,
+            "valid_ranking_groups": 1
+          },
+          "grip_sum_lb": {
+            "n": 43,
+            "subjects": 43,
+            "clusters": 43,
+            "status": {
+              "answered": 43
+            },
+            "coverage": 1.0,
+            "points_all": 72.587209,
+            "selective_utility": 0.451744,
+            "mae_answered": 10.965116,
+            "median_ae_answered": 10.0,
+            "bias_answered": -5.360465,
+            "spearman_answered": 0.917105,
+            "unit": "磅",
+            "scale_cap": 40,
+            "points_ci95_cluster_bootstrap": [
+              67.093,
+              77.5581
+            ],
+            "macro_group_points": 72.587209,
+            "n_groups": 1,
+            "group_spearman": 0.917105,
+            "valid_ranking_groups": 1
+          },
+          "grip_sum_lb_control": {
+            "n": 36,
+            "subjects": 36,
+            "clusters": 36,
+            "status": {
+              "answered": 36
+            },
+            "coverage": 1.0,
+            "points_all": 75.555556,
+            "selective_utility": 0.511111,
+            "mae_answered": 9.777778,
+            "median_ae_answered": 7.0,
+            "bias_answered": -5.555556,
+            "spearman_answered": 0.900715,
+            "unit": "磅",
+            "scale_cap": 40,
+            "points_ci95_cluster_bootstrap": [
+              68.0208,
+              82.5694
+            ],
+            "macro_group_points": 75.555556,
+            "n_groups": 1,
+            "group_spearman": 0.900715,
+            "valid_ranking_groups": 1
+          },
+          "oxygen": {
+            "n": 14,
+            "subjects": 14,
+            "clusters": 14,
+            "status": {
+              "answered": 14
+            },
+            "coverage": 1.0,
+            "points_all": 91.92,
+            "selective_utility": 0.8384,
+            "mae_answered": 40.4,
+            "median_ae_answered": 29.0,
+            "bias_answered": -27.4,
+            "spearman_answered": 0.980176,
+            "unit": "毫升/分钟",
+            "scale_cap": 500,
+            "points_ci95_cluster_bootstrap": [
+              88.4114,
+              94.9
+            ],
+            "macro_group_points": 91.92,
+            "n_groups": 1,
+            "group_spearman": 0.980176,
+            "valid_ranking_groups": 1
+          },
+          "oxygen_control": {
+            "n": 31,
+            "subjects": 31,
+            "clusters": 31,
+            "status": {
+              "answered": 31
+            },
+            "coverage": 1.0,
+            "points_all": 82.158065,
+            "selective_utility": 0.643161,
+            "mae_answered": 89.209677,
+            "median_ae_answered": 50.0,
+            "bias_answered": -70.596774,
+            "spearman_answered": 0.968542,
+            "unit": "毫升/分钟",
+            "scale_cap": 500,
+            "points_ci95_cluster_bootstrap": [
+              73.2355,
+              89.6161
+            ],
+            "macro_group_points": 81.832917,
+            "n_groups": 2,
+            "group_spearman": 0.94478,
+            "valid_ranking_groups": 2
+          },
+          "qg_hr": {
+            "n": 32,
+            "subjects": 32,
+            "clusters": 32,
+            "status": {
+              "answered": 32
+            },
+            "coverage": 1.0,
+            "points_all": 85.609375,
+            "selective_utility": 0.712188,
+            "mae_answered": 2.878125,
+            "median_ae_answered": 2.435,
+            "bias_answered": -1.920625,
+            "spearman_answered": 0.91239,
+            "unit": "次/分",
+            "scale_cap": 20,
+            "points_ci95_cluster_bootstrap": [
+              81.3688,
+              89.3922
+            ],
+            "macro_group_points": 85.609375,
+            "n_groups": 1,
+            "group_spearman": 0.91239,
+            "valid_ranking_groups": 1
+          },
+          "rank": {
+            "n": 41,
+            "subjects": 41,
+            "clusters": 23,
+            "status": {
+              "answered": 41
+            },
+            "coverage": 1.0,
+            "points_all": 72.740999,
+            "selective_utility": 0.45482,
+            "mae_answered": 1.02439,
+            "median_ae_answered": 1.0,
+            "bias_answered": 0.146341,
+            "spearman_answered": 0.52115,
+            "exact_all": 0.390244,
+            "exact_answered": 0.390244,
+            "within_one_all": 0.707317,
+            "chance_exact_full_coverage": 0.22921,
+            "normalized_mae_answered": 0.27259,
+            "unit": "名",
+            "scale_cap": "field_size_minus_one",
+            "points_ci95_cluster_bootstrap": [
+              64.6599,
+              80.7937
+            ],
+            "macro_group_points": 71.873706,
+            "n_groups": 23,
+            "group_spearman": 0.395642,
+            "valid_ranking_groups": 6
+          },
+          "round_rank": {
+            "n": 101,
+            "subjects": 101,
+            "clusters": 22,
+            "status": {
+              "answered": 101
+            },
+            "coverage": 1.0,
+            "points_all": 81.471004,
+            "selective_utility": 0.62942,
+            "mae_answered": 1.29703,
+            "median_ae_answered": 1.0,
+            "bias_answered": -0.029703,
+            "spearman_answered": 0.738633,
+            "exact_all": 0.237624,
+            "exact_answered": 0.237624,
+            "within_one_all": 0.60396,
+            "chance_exact_full_coverage": 0.125,
+            "normalized_mae_answered": 0.18529,
+            "unit": "名",
+            "scale_cap": "field_size_minus_one",
+            "points_ci95_cluster_bootstrap": [
+              79.3789,
+              83.7594
+            ],
+            "macro_group_points": 82.722635,
+            "n_groups": 22,
+            "group_spearman": 0.728654,
+            "valid_ranking_groups": 12
+          },
+          "seated_walk": {
+            "n": 73,
+            "subjects": 73,
+            "clusters": 73,
+            "status": {
+              "answered": 73
+            },
+            "coverage": 1.0,
+            "points_all": 70.194064,
+            "selective_utility": 0.403881,
+            "mae_answered": 35.767123,
+            "median_ae_answered": 34.0,
+            "bias_answered": 12.369863,
+            "spearman_answered": null,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              66.4155,
+              74.0525
+            ],
+            "macro_group_points": 70.194064,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "seated_walk_control": {
+            "n": 78,
+            "subjects": 78,
+            "clusters": 78,
+            "status": {
+              "answered": 78
+            },
+            "coverage": 1.0,
+            "points_all": 62.948718,
+            "selective_utility": 0.258974,
+            "mae_answered": 44.461538,
+            "median_ae_answered": 44.0,
+            "bias_answered": 27.820513,
+            "spearman_answered": null,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              58.2692,
+              68.0876
+            ],
+            "macro_group_points": 62.948718,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "teacher": {
+            "n": 12,
+            "subjects": 12,
+            "clusters": 12,
+            "status": {
+              "answered": 12
+            },
+            "coverage": 1.0,
+            "points_all": 49.441125,
+            "selective_utility": -0.011177,
+            "mae_answered": 1.532482,
+            "median_ae_answered": 1.367903,
+            "bias_answered": 1.291583,
+            "spearman_answered": 0.48951,
+            "unit": "分",
+            "scale_cap": 3,
+            "points_ci95_cluster_bootstrap": [
+              32.2656,
+              66.5582
+            ],
+            "macro_group_points": 49.441125,
+            "n_groups": 1,
+            "group_spearman": 0.48951,
+            "valid_ranking_groups": 1
+          },
+          "tug": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 68.641026,
+            "selective_utility": 0.372821,
+            "mae_answered": 0.940769,
+            "median_ae_answered": 0.953334,
+            "bias_answered": 0.940769,
+            "spearman_answered": 0.84547,
+            "unit": "秒",
+            "scale_cap": 3,
+            "points_ci95_cluster_bootstrap": [
+              67.1368,
+              70.1966
+            ],
+            "macro_group_points": 68.641026,
+            "n_groups": 1,
+            "group_spearman": 0.84547,
+            "valid_ranking_groups": 1
+          },
+          "tug_control": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 87.615386,
+            "selective_utility": 0.752308,
+            "mae_answered": 0.371538,
+            "median_ae_answered": 0.361667,
+            "bias_answered": 0.371538,
+            "spearman_answered": 0.918605,
+            "unit": "秒",
+            "scale_cap": 3,
+            "points_ci95_cluster_bootstrap": [
+              85.8718,
+              89.3462
+            ],
+            "macro_group_points": 87.615386,
+            "n_groups": 1,
+            "group_spearman": 0.918605,
+            "valid_ranking_groups": 1
+          },
+          "walk": {
+            "n": 23,
+            "subjects": 23,
+            "clusters": 23,
+            "status": {
+              "answered": 23
+            },
+            "coverage": 1.0,
+            "points_all": 68.991667,
+            "selective_utility": 0.379833,
+            "mae_answered": 40.773478,
+            "median_ae_answered": 27.48,
+            "bias_answered": -4.648261,
+            "spearman_answered": 0.76174,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              57.4775,
+              79.5938
+            ],
+            "macro_group_points": 68.991667,
+            "n_groups": 1,
+            "group_spearman": 0.76174,
+            "valid_ranking_groups": 1
+          },
+          "walk6": {
+            "n": 54,
+            "subjects": 54,
+            "clusters": 54,
+            "status": {
+              "answered": 54
+            },
+            "coverage": 1.0,
+            "points_all": 59.274691,
+            "selective_utility": 0.185494,
+            "mae_answered": 51.555556,
+            "median_ae_answered": 31.0,
+            "bias_answered": -43.074074,
+            "spearman_answered": 0.426691,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              49.4599,
+              68.7037
+            ],
+            "macro_group_points": 59.274691,
+            "n_groups": 2,
+            "group_spearman": 0.499685,
+            "valid_ranking_groups": 2
+          },
+          "walk6_control": {
+            "n": 27,
+            "subjects": 27,
+            "clusters": 27,
+            "status": {
+              "answered": 27
+            },
+            "coverage": 1.0,
+            "points_all": 93.703704,
+            "selective_utility": 0.874074,
+            "mae_answered": 7.555556,
+            "median_ae_answered": 6.0,
+            "bias_answered": 2.37037,
+            "spearman_answered": 0.976609,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              91.9753,
+              95.3086
+            ],
+            "macro_group_points": 93.703704,
+            "n_groups": 1,
+            "group_spearman": 0.976609,
+            "valid_ranking_groups": 1
+          },
+          "walk_control": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 61.528526,
+            "selective_utility": 0.230571,
+            "mae_answered": 48.31,
+            "median_ae_answered": 23.65,
+            "bias_answered": 7.230769,
+            "spearman_answered": 0.73893,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              47.9612,
+              74.8468
+            ],
+            "macro_group_points": 61.528526,
+            "n_groups": 1,
+            "group_spearman": 0.73893,
+            "valid_ranking_groups": 1
+          }
+        }
+      },
+      "trend": {
+        "run": "v080-holdout-trend",
+        "report_sha256": "81748c5fe234e59a40de62bc5b6e4df354878dc540d54a2272bd35f4f9780d2c",
+        "scores": {
+          "contest": {
+            "n": 705,
+            "subjects": 705,
+            "clusters": 305,
+            "status": {
+              "answered": 705
+            },
+            "coverage": 1.0,
+            "points_all": 52.683697,
+            "selective_utility": 0.053674,
+            "mae_answered": 0.319184,
+            "median_ae_answered": 0.205667,
+            "bias_answered": -0.066422,
+            "spearman_answered": 0.762496,
+            "unit": "分",
+            "scale_cap": 0.5,
+            "points_ci95_cluster_bootstrap": [
+              47.1947,
+              57.423
+            ],
+            "macro_group_points": 45.77252,
+            "n_groups": 305,
+            "group_spearman": 0.504719,
+            "valid_ranking_groups": 79
+          },
+          "dpsi": {
+            "n": 9,
+            "subjects": 9,
+            "clusters": 9,
+            "status": {
+              "answered": 9
+            },
+            "coverage": 1.0,
+            "points_all": 39.037778,
+            "selective_utility": -0.219244,
+            "mae_answered": 0.079544,
+            "median_ae_answered": 0.05414,
+            "bias_answered": 0.079544,
+            "spearman_answered": null,
+            "unit": "无量纲",
+            "scale_cap": 0.1,
+            "points_ci95_cluster_bootstrap": [
+              18.3644,
+              60.6433
+            ],
+            "macro_group_points": 39.037778,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "duel_rank": {
+            "n": 11,
+            "subjects": 11,
+            "clusters": 10,
+            "status": {
+              "answered": 11
+            },
+            "coverage": 1.0,
+            "points_all": 72.727273,
+            "selective_utility": 0.454545,
+            "mae_answered": 0.272727,
+            "median_ae_answered": 0.0,
+            "bias_answered": 0.090909,
+            "spearman_answered": 0.448543,
+            "exact_all": 0.727273,
+            "exact_answered": 0.727273,
+            "chance_exact_full_coverage": 0.5,
+            "normalized_mae_answered": 0.272727,
+            "balanced_accuracy_all": 0.716667,
+            "unit": "名",
+            "scale_cap": "field_size_minus_one",
+            "points_ci95_cluster_bootstrap": [
+              41.6667,
+              100.0
+            ],
+            "macro_group_points": 80.0,
+            "n_groups": 10,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "expert_class": {
+            "n": 30,
+            "subjects": 30,
+            "clusters": 30,
+            "status": {
+              "answered": 30
+            },
+            "coverage": 1.0,
+            "points_all": 73.333333,
+            "selective_utility": 0.466667,
+            "mae_answered": 0.266667,
+            "median_ae_answered": 0.0,
+            "bias_answered": -0.2,
+            "spearman_answered": 0.402147,
+            "confusion_all": {
+              "0": {
+                "0": 18,
+                "1": 1
+              },
+              "1": {
+                "0": 7,
+                "1": 4
+              }
+            },
+            "accuracy_all": 0.733333,
+            "balanced_accuracy_all": 0.655502,
+            "unit": "类别编码",
+            "scale_cap": 1,
+            "points_ci95_cluster_bootstrap": [
+              56.6667,
+              90.0
+            ],
+            "macro_group_points": 77.777778,
+            "n_groups": 2,
+            "group_spearman": 0.498061,
+            "valid_ranking_groups": 2
+          },
+          "finger_distance": {
+            "n": 30,
+            "subjects": 30,
+            "clusters": 30,
+            "status": {
+              "answered": 30
+            },
+            "coverage": 1.0,
+            "points_all": 25.106667,
+            "selective_utility": -0.497867,
+            "mae_answered": 8.646667,
+            "median_ae_answered": 6.915,
+            "bias_answered": 8.646667,
+            "spearman_answered": 0.603627,
+            "unit": "厘米",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              17.2467,
+              33.6867
+            ],
+            "macro_group_points": 25.106667,
+            "n_groups": 1,
+            "group_spearman": 0.603627,
+            "valid_ranking_groups": 1
+          },
+          "finger_distance_control": {
+            "n": 30,
+            "subjects": 30,
+            "clusters": 30,
+            "status": {
+              "answered": 30
+            },
+            "coverage": 1.0,
+            "points_all": 48.356667,
+            "selective_utility": -0.032867,
+            "mae_answered": 5.366667,
+            "median_ae_answered": 4.525,
+            "bias_answered": 5.366667,
+            "spearman_answered": 0.800756,
+            "unit": "厘米",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              38.37,
+              57.1
+            ],
+            "macro_group_points": 48.356667,
+            "n_groups": 1,
+            "group_spearman": 0.800756,
+            "valid_ranking_groups": 1
+          },
+          "fitness_index": {
+            "n": 71,
+            "subjects": 71,
+            "clusters": 71,
+            "status": {
+              "answered": 71
+            },
+            "coverage": 1.0,
+            "points_all": 54.957325,
+            "selective_utility": 0.099147,
+            "mae_answered": 32.918025,
+            "median_ae_answered": 28.462448,
+            "bias_answered": -18.185723,
+            "spearman_answered": null,
+            "unit": "标准分之和",
+            "scale_cap": 70,
+            "points_ci95_cluster_bootstrap": [
+              47.3997,
+              62.0469
+            ],
+            "macro_group_points": 54.819169,
+            "n_groups": 2,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "grip": {
+            "n": 24,
+            "subjects": 24,
+            "clusters": 24,
+            "status": {
+              "answered": 24
+            },
+            "coverage": 1.0,
+            "points_all": 69.375,
+            "selective_utility": 0.3875,
+            "mae_answered": 3.0625,
+            "median_ae_answered": 3.05,
+            "bias_answered": -3.0625,
+            "spearman_answered": 0.918825,
+            "unit": "千克",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              66.5,
+              72.375
+            ],
+            "macro_group_points": 69.375,
+            "n_groups": 1,
+            "group_spearman": 0.918825,
+            "valid_ranking_groups": 1
+          },
+          "grip_control": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 85.076923,
+            "selective_utility": 0.701538,
+            "mae_answered": 1.492308,
+            "median_ae_answered": 1.4,
+            "bias_answered": -0.269231,
+            "spearman_answered": 0.813078,
+            "unit": "千克",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              80.8077,
+              88.8462
+            ],
+            "macro_group_points": 85.076923,
+            "n_groups": 1,
+            "group_spearman": 0.813078,
+            "valid_ranking_groups": 1
+          },
+          "grip_sum_lb": {
+            "n": 43,
+            "subjects": 43,
+            "clusters": 43,
+            "status": {
+              "answered": 43
+            },
+            "coverage": 1.0,
+            "points_all": 65.843023,
+            "selective_utility": 0.31686,
+            "mae_answered": 14.011628,
+            "median_ae_answered": 11.0,
+            "bias_answered": -5.383721,
+            "spearman_answered": 0.831331,
+            "unit": "磅",
+            "scale_cap": 40,
+            "points_ci95_cluster_bootstrap": [
+              56.4244,
+              74.3895
+            ],
+            "macro_group_points": 65.843023,
+            "n_groups": 1,
+            "group_spearman": 0.831331,
+            "valid_ranking_groups": 1
+          },
+          "grip_sum_lb_control": {
+            "n": 36,
+            "subjects": 36,
+            "clusters": 36,
+            "status": {
+              "answered": 36
+            },
+            "coverage": 1.0,
+            "points_all": 66.319444,
+            "selective_utility": 0.326389,
+            "mae_answered": 15.222222,
+            "median_ae_answered": 10.75,
+            "bias_answered": -6.444444,
+            "spearman_answered": 0.760484,
+            "unit": "磅",
+            "scale_cap": 40,
+            "points_ci95_cluster_bootstrap": [
+              57.6389,
+              74.5486
+            ],
+            "macro_group_points": 66.319444,
+            "n_groups": 1,
+            "group_spearman": 0.760484,
+            "valid_ranking_groups": 1
+          },
+          "oxygen": {
+            "n": 14,
+            "subjects": 14,
+            "clusters": 14,
+            "status": {
+              "answered": 14
+            },
+            "coverage": 1.0,
+            "points_all": 91.92,
+            "selective_utility": 0.8384,
+            "mae_answered": 40.4,
+            "median_ae_answered": 29.0,
+            "bias_answered": -27.4,
+            "spearman_answered": 0.980176,
+            "unit": "毫升/分钟",
+            "scale_cap": 500,
+            "points_ci95_cluster_bootstrap": [
+              88.4114,
+              94.9
+            ],
+            "macro_group_points": 91.92,
+            "n_groups": 1,
+            "group_spearman": 0.980176,
+            "valid_ranking_groups": 1
+          },
+          "oxygen_control": {
+            "n": 31,
+            "subjects": 31,
+            "clusters": 31,
+            "status": {
+              "answered": 31
+            },
+            "coverage": 1.0,
+            "points_all": 82.158065,
+            "selective_utility": 0.643161,
+            "mae_answered": 89.209677,
+            "median_ae_answered": 50.0,
+            "bias_answered": -70.596774,
+            "spearman_answered": 0.968542,
+            "unit": "毫升/分钟",
+            "scale_cap": 500,
+            "points_ci95_cluster_bootstrap": [
+              73.2355,
+              89.6161
+            ],
+            "macro_group_points": 81.832917,
+            "n_groups": 2,
+            "group_spearman": 0.94478,
+            "valid_ranking_groups": 2
+          },
+          "qg_hr": {
+            "n": 32,
+            "subjects": 32,
+            "clusters": 32,
+            "status": {
+              "answered": 32
+            },
+            "coverage": 1.0,
+            "points_all": 85.609375,
+            "selective_utility": 0.712188,
+            "mae_answered": 2.878125,
+            "median_ae_answered": 2.435,
+            "bias_answered": -1.920625,
+            "spearman_answered": 0.91239,
+            "unit": "次/分",
+            "scale_cap": 20,
+            "points_ci95_cluster_bootstrap": [
+              81.3688,
+              89.3922
+            ],
+            "macro_group_points": 85.609375,
+            "n_groups": 1,
+            "group_spearman": 0.91239,
+            "valid_ranking_groups": 1
+          },
+          "rank": {
+            "n": 41,
+            "subjects": 41,
+            "clusters": 23,
+            "status": {
+              "answered": 41
+            },
+            "coverage": 1.0,
+            "points_all": 67.799071,
+            "selective_utility": 0.355981,
+            "mae_answered": 1.170732,
+            "median_ae_answered": 1.0,
+            "bias_answered": 0.097561,
+            "spearman_answered": 0.522741,
+            "exact_all": 0.292683,
+            "exact_answered": 0.292683,
+            "within_one_all": 0.707317,
+            "chance_exact_full_coverage": 0.22921,
+            "normalized_mae_answered": 0.322009,
+            "unit": "名",
+            "scale_cap": "field_size_minus_one",
+            "points_ci95_cluster_bootstrap": [
+              59.4538,
+              75.1087
+            ],
+            "macro_group_points": 66.633885,
+            "n_groups": 23,
+            "group_spearman": 0.657793,
+            "valid_ranking_groups": 6
+          },
+          "round_rank": {
+            "n": 101,
+            "subjects": 101,
+            "clusters": 22,
+            "status": {
+              "answered": 101
+            },
+            "coverage": 1.0,
+            "points_all": 83.87553,
+            "selective_utility": 0.677511,
+            "mae_answered": 1.128713,
+            "median_ae_answered": 1.0,
+            "bias_answered": 0.0,
+            "spearman_answered": 0.747744,
+            "exact_all": 0.316832,
+            "exact_answered": 0.316832,
+            "within_one_all": 0.722772,
+            "chance_exact_full_coverage": 0.125,
+            "normalized_mae_answered": 0.161245,
+            "unit": "名",
+            "scale_cap": "field_size_minus_one",
+            "points_ci95_cluster_bootstrap": [
+              80.3571,
+              86.9388
+            ],
+            "macro_group_points": 83.634818,
+            "n_groups": 22,
+            "group_spearman": 0.731349,
+            "valid_ranking_groups": 12
+          },
+          "seated_walk": {
+            "n": 73,
+            "subjects": 73,
+            "clusters": 73,
+            "status": {
+              "answered": 73
+            },
+            "coverage": 1.0,
+            "points_all": 70.194064,
+            "selective_utility": 0.403881,
+            "mae_answered": 35.767123,
+            "median_ae_answered": 34.0,
+            "bias_answered": 12.369863,
+            "spearman_answered": null,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              66.4155,
+              74.0525
+            ],
+            "macro_group_points": 70.194064,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "seated_walk_control": {
+            "n": 78,
+            "subjects": 78,
+            "clusters": 78,
+            "status": {
+              "answered": 78
+            },
+            "coverage": 1.0,
+            "points_all": 62.948718,
+            "selective_utility": 0.258974,
+            "mae_answered": 44.461538,
+            "median_ae_answered": 44.0,
+            "bias_answered": 27.820513,
+            "spearman_answered": null,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              58.2692,
+              68.0876
+            ],
+            "macro_group_points": 62.948718,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "teacher": {
+            "n": 12,
+            "subjects": 12,
+            "clusters": 12,
+            "status": {
+              "answered": 12
+            },
+            "coverage": 1.0,
+            "points_all": 49.441125,
+            "selective_utility": -0.011177,
+            "mae_answered": 1.532482,
+            "median_ae_answered": 1.367903,
+            "bias_answered": 1.291583,
+            "spearman_answered": 0.48951,
+            "unit": "分",
+            "scale_cap": 3,
+            "points_ci95_cluster_bootstrap": [
+              32.2656,
+              66.5582
+            ],
+            "macro_group_points": 49.441125,
+            "n_groups": 1,
+            "group_spearman": 0.48951,
+            "valid_ranking_groups": 1
+          },
+          "tug": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 68.641026,
+            "selective_utility": 0.372821,
+            "mae_answered": 0.940769,
+            "median_ae_answered": 0.953334,
+            "bias_answered": 0.940769,
+            "spearman_answered": 0.84547,
+            "unit": "秒",
+            "scale_cap": 3,
+            "points_ci95_cluster_bootstrap": [
+              67.1368,
+              70.1966
+            ],
+            "macro_group_points": 68.641026,
+            "n_groups": 1,
+            "group_spearman": 0.84547,
+            "valid_ranking_groups": 1
+          },
+          "tug_control": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 87.615386,
+            "selective_utility": 0.752308,
+            "mae_answered": 0.371538,
+            "median_ae_answered": 0.361667,
+            "bias_answered": 0.371538,
+            "spearman_answered": 0.918605,
+            "unit": "秒",
+            "scale_cap": 3,
+            "points_ci95_cluster_bootstrap": [
+              85.8718,
+              89.3462
+            ],
+            "macro_group_points": 87.615386,
+            "n_groups": 1,
+            "group_spearman": 0.918605,
+            "valid_ranking_groups": 1
+          },
+          "walk": {
+            "n": 23,
+            "subjects": 23,
+            "clusters": 23,
+            "status": {
+              "answered": 23
+            },
+            "coverage": 1.0,
+            "points_all": 55.956884,
+            "selective_utility": 0.119138,
+            "mae_answered": 57.062174,
+            "median_ae_answered": 39.65,
+            "bias_answered": 7.482174,
+            "spearman_answered": 0.686604,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              42.55,
+              70.0862
+            ],
+            "macro_group_points": 55.956884,
+            "n_groups": 1,
+            "group_spearman": 0.686604,
+            "valid_ranking_groups": 1
+          },
+          "walk6": {
+            "n": 54,
+            "subjects": 54,
+            "clusters": 54,
+            "status": {
+              "answered": 54
+            },
+            "coverage": 1.0,
+            "points_all": 59.274691,
+            "selective_utility": 0.185494,
+            "mae_answered": 51.555556,
+            "median_ae_answered": 31.0,
+            "bias_answered": -43.074074,
+            "spearman_answered": 0.426691,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              49.4599,
+              68.7037
+            ],
+            "macro_group_points": 59.274691,
+            "n_groups": 2,
+            "group_spearman": 0.499685,
+            "valid_ranking_groups": 2
+          },
+          "walk6_control": {
+            "n": 27,
+            "subjects": 27,
+            "clusters": 27,
+            "status": {
+              "answered": 27
+            },
+            "coverage": 1.0,
+            "points_all": 93.703704,
+            "selective_utility": 0.874074,
+            "mae_answered": 7.555556,
+            "median_ae_answered": 6.0,
+            "bias_answered": 2.37037,
+            "spearman_answered": 0.976609,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              91.9753,
+              95.3086
+            ],
+            "macro_group_points": 93.703704,
+            "n_groups": 1,
+            "group_spearman": 0.976609,
+            "valid_ranking_groups": 1
+          },
+          "walk_control": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 46.151603,
+            "selective_utility": -0.076968,
+            "mae_answered": 74.593846,
+            "median_ae_answered": 54.26,
+            "bias_answered": 38.869231,
+            "spearman_answered": 0.799658,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              33.0208,
+              59.4571
+            ],
+            "macro_group_points": 46.151603,
+            "n_groups": 1,
+            "group_spearman": 0.799658,
+            "valid_ranking_groups": 1
+          }
+        }
+      },
+      "matched": {
+        "run": "v080-holdout-matched",
+        "report_sha256": "1161ee85c2a26b8cb9691258559d9ba7d1e92044ba48bc6300b9fda0c9dc3f07",
+        "scores": {
+          "contest": {
+            "n": 705,
+            "subjects": 705,
+            "clusters": 305,
+            "status": {
+              "answered": 705
+            },
+            "coverage": 1.0,
+            "points_all": 54.762624,
+            "selective_utility": 0.095252,
+            "mae_answered": 0.295849,
+            "median_ae_answered": 0.182,
+            "bias_answered": -0.069351,
+            "spearman_answered": 0.783185,
+            "unit": "分",
+            "scale_cap": 0.5,
+            "points_ci95_cluster_bootstrap": [
+              49.792,
+              59.3778
+            ],
+            "macro_group_points": 47.980498,
+            "n_groups": 305,
+            "group_spearman": 0.486507,
+            "valid_ranking_groups": 79
+          },
+          "dpsi": {
+            "n": 9,
+            "subjects": 9,
+            "clusters": 9,
+            "status": {
+              "answered": 9
+            },
+            "coverage": 1.0,
+            "points_all": 39.037778,
+            "selective_utility": -0.219244,
+            "mae_answered": 0.079544,
+            "median_ae_answered": 0.05414,
+            "bias_answered": 0.079544,
+            "spearman_answered": null,
+            "unit": "无量纲",
+            "scale_cap": 0.1,
+            "points_ci95_cluster_bootstrap": [
+              18.3644,
+              60.6433
+            ],
+            "macro_group_points": 39.037778,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "duel_rank": {
+            "n": 11,
+            "subjects": 11,
+            "clusters": 10,
+            "status": {
+              "answered": 11
+            },
+            "coverage": 1.0,
+            "points_all": 72.727273,
+            "selective_utility": 0.454545,
+            "mae_answered": 0.272727,
+            "median_ae_answered": 0.0,
+            "bias_answered": 0.090909,
+            "spearman_answered": 0.448543,
+            "exact_all": 0.727273,
+            "exact_answered": 0.727273,
+            "chance_exact_full_coverage": 0.5,
+            "normalized_mae_answered": 0.272727,
+            "balanced_accuracy_all": 0.716667,
+            "unit": "名",
+            "scale_cap": "field_size_minus_one",
+            "points_ci95_cluster_bootstrap": [
+              41.6667,
+              100.0
+            ],
+            "macro_group_points": 80.0,
+            "n_groups": 10,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "expert_class": {
+            "n": 30,
+            "subjects": 30,
+            "clusters": 30,
+            "status": {
+              "answered": 30
+            },
+            "coverage": 1.0,
+            "points_all": 73.333333,
+            "selective_utility": 0.466667,
+            "mae_answered": 0.266667,
+            "median_ae_answered": 0.0,
+            "bias_answered": -0.2,
+            "spearman_answered": 0.402147,
+            "confusion_all": {
+              "0": {
+                "0": 18,
+                "1": 1
+              },
+              "1": {
+                "0": 7,
+                "1": 4
+              }
+            },
+            "accuracy_all": 0.733333,
+            "balanced_accuracy_all": 0.655502,
+            "unit": "类别编码",
+            "scale_cap": 1,
+            "points_ci95_cluster_bootstrap": [
+              56.6667,
+              90.0
+            ],
+            "macro_group_points": 77.777778,
+            "n_groups": 2,
+            "group_spearman": 0.498061,
+            "valid_ranking_groups": 2
+          },
+          "finger_distance": {
+            "n": 30,
+            "subjects": 30,
+            "clusters": 30,
+            "status": {
+              "answered": 30
+            },
+            "coverage": 1.0,
+            "points_all": 25.106667,
+            "selective_utility": -0.497867,
+            "mae_answered": 8.646667,
+            "median_ae_answered": 6.915,
+            "bias_answered": 8.646667,
+            "spearman_answered": 0.603627,
+            "unit": "厘米",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              17.2467,
+              33.6867
+            ],
+            "macro_group_points": 25.106667,
+            "n_groups": 1,
+            "group_spearman": 0.603627,
+            "valid_ranking_groups": 1
+          },
+          "finger_distance_control": {
+            "n": 30,
+            "subjects": 30,
+            "clusters": 30,
+            "status": {
+              "answered": 30
+            },
+            "coverage": 1.0,
+            "points_all": 48.356667,
+            "selective_utility": -0.032867,
+            "mae_answered": 5.366667,
+            "median_ae_answered": 4.525,
+            "bias_answered": 5.366667,
+            "spearman_answered": 0.800756,
+            "unit": "厘米",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              38.37,
+              57.1
+            ],
+            "macro_group_points": 48.356667,
+            "n_groups": 1,
+            "group_spearman": 0.800756,
+            "valid_ranking_groups": 1
+          },
+          "fitness_index": {
+            "n": 71,
+            "subjects": 71,
+            "clusters": 71,
+            "status": {
+              "answered": 71
+            },
+            "coverage": 1.0,
+            "points_all": 54.957325,
+            "selective_utility": 0.099147,
+            "mae_answered": 32.918025,
+            "median_ae_answered": 28.462448,
+            "bias_answered": -18.185723,
+            "spearman_answered": null,
+            "unit": "标准分之和",
+            "scale_cap": 70,
+            "points_ci95_cluster_bootstrap": [
+              47.3997,
+              62.0469
+            ],
+            "macro_group_points": 54.819169,
+            "n_groups": 2,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "grip": {
+            "n": 24,
+            "subjects": 24,
+            "clusters": 24,
+            "status": {
+              "answered": 24
+            },
+            "coverage": 1.0,
+            "points_all": 69.375,
+            "selective_utility": 0.3875,
+            "mae_answered": 3.0625,
+            "median_ae_answered": 3.05,
+            "bias_answered": -3.0625,
+            "spearman_answered": 0.918825,
+            "unit": "千克",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              66.5,
+              72.375
+            ],
+            "macro_group_points": 69.375,
+            "n_groups": 1,
+            "group_spearman": 0.918825,
+            "valid_ranking_groups": 1
+          },
+          "grip_control": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 85.076923,
+            "selective_utility": 0.701538,
+            "mae_answered": 1.492308,
+            "median_ae_answered": 1.4,
+            "bias_answered": -0.269231,
+            "spearman_answered": 0.813078,
+            "unit": "千克",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              80.8077,
+              88.8462
+            ],
+            "macro_group_points": 85.076923,
+            "n_groups": 1,
+            "group_spearman": 0.813078,
+            "valid_ranking_groups": 1
+          },
+          "grip_sum_lb": {
+            "n": 43,
+            "subjects": 43,
+            "clusters": 43,
+            "status": {
+              "answered": 43
+            },
+            "coverage": 1.0,
+            "points_all": 71.453488,
+            "selective_utility": 0.42907,
+            "mae_answered": 11.418605,
+            "median_ae_answered": 9.0,
+            "bias_answered": -5.372093,
+            "spearman_answered": 0.902328,
+            "unit": "磅",
+            "scale_cap": 40,
+            "points_ci95_cluster_bootstrap": [
+              64.4186,
+              77.5
+            ],
+            "macro_group_points": 71.453488,
+            "n_groups": 1,
+            "group_spearman": 0.902328,
+            "valid_ranking_groups": 1
+          },
+          "grip_sum_lb_control": {
+            "n": 36,
+            "subjects": 36,
+            "clusters": 36,
+            "status": {
+              "answered": 36
+            },
+            "coverage": 1.0,
+            "points_all": 72.5,
+            "selective_utility": 0.45,
+            "mae_answered": 11.722222,
+            "median_ae_answered": 8.0,
+            "bias_answered": -6.0,
+            "spearman_answered": 0.82495,
+            "unit": "磅",
+            "scale_cap": 40,
+            "points_ci95_cluster_bootstrap": [
+              64.0278,
+              80.0
+            ],
+            "macro_group_points": 72.5,
+            "n_groups": 1,
+            "group_spearman": 0.82495,
+            "valid_ranking_groups": 1
+          },
+          "oxygen": {
+            "n": 14,
+            "subjects": 14,
+            "clusters": 14,
+            "status": {
+              "answered": 14
+            },
+            "coverage": 1.0,
+            "points_all": 91.92,
+            "selective_utility": 0.8384,
+            "mae_answered": 40.4,
+            "median_ae_answered": 29.0,
+            "bias_answered": -27.4,
+            "spearman_answered": 0.980176,
+            "unit": "毫升/分钟",
+            "scale_cap": 500,
+            "points_ci95_cluster_bootstrap": [
+              88.4114,
+              94.9
+            ],
+            "macro_group_points": 91.92,
+            "n_groups": 1,
+            "group_spearman": 0.980176,
+            "valid_ranking_groups": 1
+          },
+          "oxygen_control": {
+            "n": 31,
+            "subjects": 31,
+            "clusters": 31,
+            "status": {
+              "answered": 31
+            },
+            "coverage": 1.0,
+            "points_all": 82.158065,
+            "selective_utility": 0.643161,
+            "mae_answered": 89.209677,
+            "median_ae_answered": 50.0,
+            "bias_answered": -70.596774,
+            "spearman_answered": 0.968542,
+            "unit": "毫升/分钟",
+            "scale_cap": 500,
+            "points_ci95_cluster_bootstrap": [
+              73.2355,
+              89.6161
+            ],
+            "macro_group_points": 81.832917,
+            "n_groups": 2,
+            "group_spearman": 0.94478,
+            "valid_ranking_groups": 2
+          },
+          "qg_hr": {
+            "n": 32,
+            "subjects": 32,
+            "clusters": 32,
+            "status": {
+              "answered": 32
+            },
+            "coverage": 1.0,
+            "points_all": 85.609375,
+            "selective_utility": 0.712188,
+            "mae_answered": 2.878125,
+            "median_ae_answered": 2.435,
+            "bias_answered": -1.920625,
+            "spearman_answered": 0.91239,
+            "unit": "次/分",
+            "scale_cap": 20,
+            "points_ci95_cluster_bootstrap": [
+              81.3688,
+              89.3922
+            ],
+            "macro_group_points": 85.609375,
+            "n_groups": 1,
+            "group_spearman": 0.91239,
+            "valid_ranking_groups": 1
+          },
+          "rank": {
+            "n": 41,
+            "subjects": 41,
+            "clusters": 23,
+            "status": {
+              "answered": 41
+            },
+            "coverage": 1.0,
+            "points_all": 70.121951,
+            "selective_utility": 0.402439,
+            "mae_answered": 1.146341,
+            "median_ae_answered": 1.0,
+            "bias_answered": 0.073171,
+            "spearman_answered": 0.48498,
+            "exact_all": 0.317073,
+            "exact_answered": 0.317073,
+            "within_one_all": 0.682927,
+            "chance_exact_full_coverage": 0.22921,
+            "normalized_mae_answered": 0.29878,
+            "unit": "名",
+            "scale_cap": "field_size_minus_one",
+            "points_ci95_cluster_bootstrap": [
+              61.9048,
+              78.6047
+            ],
+            "macro_group_points": 70.809179,
+            "n_groups": 23,
+            "group_spearman": 0.485971,
+            "valid_ranking_groups": 6
+          },
+          "round_rank": {
+            "n": 101,
+            "subjects": 101,
+            "clusters": 22,
+            "status": {
+              "answered": 101
+            },
+            "coverage": 1.0,
+            "points_all": 83.87553,
+            "selective_utility": 0.677511,
+            "mae_answered": 1.128713,
+            "median_ae_answered": 1.0,
+            "bias_answered": 0.0,
+            "spearman_answered": 0.747744,
+            "exact_all": 0.316832,
+            "exact_answered": 0.316832,
+            "within_one_all": 0.722772,
+            "chance_exact_full_coverage": 0.125,
+            "normalized_mae_answered": 0.161245,
+            "unit": "名",
+            "scale_cap": "field_size_minus_one",
+            "points_ci95_cluster_bootstrap": [
+              80.3571,
+              86.9388
+            ],
+            "macro_group_points": 83.634818,
+            "n_groups": 22,
+            "group_spearman": 0.731349,
+            "valid_ranking_groups": 12
+          },
+          "seated_walk": {
+            "n": 73,
+            "subjects": 73,
+            "clusters": 73,
+            "status": {
+              "answered": 73
+            },
+            "coverage": 1.0,
+            "points_all": 70.194064,
+            "selective_utility": 0.403881,
+            "mae_answered": 35.767123,
+            "median_ae_answered": 34.0,
+            "bias_answered": 12.369863,
+            "spearman_answered": null,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              66.4155,
+              74.0525
+            ],
+            "macro_group_points": 70.194064,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "seated_walk_control": {
+            "n": 78,
+            "subjects": 78,
+            "clusters": 78,
+            "status": {
+              "answered": 78
+            },
+            "coverage": 1.0,
+            "points_all": 62.948718,
+            "selective_utility": 0.258974,
+            "mae_answered": 44.461538,
+            "median_ae_answered": 44.0,
+            "bias_answered": 27.820513,
+            "spearman_answered": null,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              58.2692,
+              68.0876
+            ],
+            "macro_group_points": 62.948718,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "teacher": {
+            "n": 12,
+            "subjects": 12,
+            "clusters": 12,
+            "status": {
+              "answered": 12
+            },
+            "coverage": 1.0,
+            "points_all": 49.441125,
+            "selective_utility": -0.011177,
+            "mae_answered": 1.532482,
+            "median_ae_answered": 1.367903,
+            "bias_answered": 1.291583,
+            "spearman_answered": 0.48951,
+            "unit": "分",
+            "scale_cap": 3,
+            "points_ci95_cluster_bootstrap": [
+              32.2656,
+              66.5582
+            ],
+            "macro_group_points": 49.441125,
+            "n_groups": 1,
+            "group_spearman": 0.48951,
+            "valid_ranking_groups": 1
+          },
+          "tug": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 68.641026,
+            "selective_utility": 0.372821,
+            "mae_answered": 0.940769,
+            "median_ae_answered": 0.953334,
+            "bias_answered": 0.940769,
+            "spearman_answered": 0.84547,
+            "unit": "秒",
+            "scale_cap": 3,
+            "points_ci95_cluster_bootstrap": [
+              67.1368,
+              70.1966
+            ],
+            "macro_group_points": 68.641026,
+            "n_groups": 1,
+            "group_spearman": 0.84547,
+            "valid_ranking_groups": 1
+          },
+          "tug_control": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 87.615386,
+            "selective_utility": 0.752308,
+            "mae_answered": 0.371538,
+            "median_ae_answered": 0.361667,
+            "bias_answered": 0.371538,
+            "spearman_answered": 0.918605,
+            "unit": "秒",
+            "scale_cap": 3,
+            "points_ci95_cluster_bootstrap": [
+              85.8718,
+              89.3462
+            ],
+            "macro_group_points": 87.615386,
+            "n_groups": 1,
+            "group_spearman": 0.918605,
+            "valid_ranking_groups": 1
+          },
+          "walk": {
+            "n": 23,
+            "subjects": 23,
+            "clusters": 23,
+            "status": {
+              "answered": 23
+            },
+            "coverage": 1.0,
+            "points_all": 63.767391,
+            "selective_utility": 0.275348,
+            "mae_answered": 46.862174,
+            "median_ae_answered": 39.06,
+            "bias_answered": 1.416957,
+            "spearman_answered": 0.744681,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              52.4917,
+              75.0884
+            ],
+            "macro_group_points": 63.767391,
+            "n_groups": 1,
+            "group_spearman": 0.744681,
+            "valid_ranking_groups": 1
+          },
+          "walk6": {
+            "n": 54,
+            "subjects": 54,
+            "clusters": 54,
+            "status": {
+              "answered": 54
+            },
+            "coverage": 1.0,
+            "points_all": 59.274691,
+            "selective_utility": 0.185494,
+            "mae_answered": 51.555556,
+            "median_ae_answered": 31.0,
+            "bias_answered": -43.074074,
+            "spearman_answered": 0.426691,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              49.4599,
+              68.7037
+            ],
+            "macro_group_points": 59.274691,
+            "n_groups": 2,
+            "group_spearman": 0.499685,
+            "valid_ranking_groups": 2
+          },
+          "walk6_control": {
+            "n": 27,
+            "subjects": 27,
+            "clusters": 27,
+            "status": {
+              "answered": 27
+            },
+            "coverage": 1.0,
+            "points_all": 93.703704,
+            "selective_utility": 0.874074,
+            "mae_answered": 7.555556,
+            "median_ae_answered": 6.0,
+            "bias_answered": 2.37037,
+            "spearman_answered": 0.976609,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              91.9753,
+              95.3086
+            ],
+            "macro_group_points": 93.703704,
+            "n_groups": 1,
+            "group_spearman": 0.976609,
+            "valid_ranking_groups": 1
+          },
+          "walk_control": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 57.793269,
+            "selective_utility": 0.155865,
+            "mae_answered": 53.755385,
+            "median_ae_answered": 48.685,
+            "bias_answered": 23.05,
+            "spearman_answered": 0.813333,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              45.2468,
+              69.7949
+            ],
+            "macro_group_points": 57.793269,
+            "n_groups": 1,
+            "group_spearman": 0.813333,
+            "valid_ranking_groups": 1
+          }
+        }
+      },
+      "selective": {
+        "run": "v080-holdout-selective",
+        "report_sha256": "5b907b4195fee6e73487d6bf6984282e79e32ae9fbc01b5b0de01963d122479f",
+        "scores": {
+          "contest": {
+            "n": 705,
+            "subjects": 705,
+            "clusters": 305,
+            "status": {
+              "answered": 301,
+              "abstain": 404
+            },
+            "coverage": 0.42695,
+            "points_all": 23.720851,
+            "selective_utility": 0.047467,
+            "mae_answered": 0.308482,
+            "median_ae_answered": 0.17,
+            "bias_answered": -0.054874,
+            "spearman_answered": 0.804908,
+            "unit": "分",
+            "scale_cap": 0.5,
+            "points_ci95_cluster_bootstrap": [
+              17.9323,
+              29.9706
+            ],
+            "macro_group_points": 17.685037,
+            "n_groups": 305,
+            "group_spearman": 0.597057,
+            "valid_ranking_groups": 24
+          },
+          "dpsi": {
+            "n": 9,
+            "subjects": 9,
+            "clusters": 9,
+            "status": {
+              "abstain": 9
+            },
+            "coverage": 0.0,
+            "points_all": 0.0,
+            "selective_utility": 0.0,
+            "mae_answered": null,
+            "median_ae_answered": null,
+            "bias_answered": null,
+            "spearman_answered": null,
+            "unit": "无量纲",
+            "scale_cap": 0.1,
+            "points_ci95_cluster_bootstrap": [
+              0.0,
+              0.0
+            ],
+            "macro_group_points": 0.0,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "duel_rank": {
+            "n": 11,
+            "subjects": 11,
+            "clusters": 10,
+            "status": {
+              "abstain": 10,
+              "answered": 1
+            },
+            "coverage": 0.090909,
+            "points_all": 9.090909,
+            "selective_utility": 0.090909,
+            "mae_answered": 0.0,
+            "median_ae_answered": 0.0,
+            "bias_answered": 0.0,
+            "spearman_answered": null,
+            "exact_all": 0.090909,
+            "exact_answered": 1.0,
+            "chance_exact_full_coverage": 0.5,
+            "normalized_mae_answered": 0.0,
+            "balanced_accuracy_all": 0.083333,
+            "unit": "名",
+            "scale_cap": "field_size_minus_one",
+            "points_ci95_cluster_bootstrap": [
+              0.0,
+              30.0
+            ],
+            "macro_group_points": 10.0,
+            "n_groups": 10,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "expert_class": {
+            "n": 30,
+            "subjects": 30,
+            "clusters": 30,
+            "status": {
+              "answered": 25,
+              "abstain": 5
+            },
+            "coverage": 0.833333,
+            "points_all": 63.333333,
+            "selective_utility": 0.433333,
+            "mae_answered": 0.24,
+            "median_ae_answered": 0.0,
+            "bias_answered": -0.24,
+            "spearman_answered": 0.429863,
+            "confusion_all": {
+              "0": {
+                "0": 17,
+                "abstain": 2
+              },
+              "1": {
+                "0": 6,
+                "1": 2,
+                "abstain": 3
+              }
+            },
+            "accuracy_all": 0.633333,
+            "balanced_accuracy_all": 0.538278,
+            "unit": "类别编码",
+            "scale_cap": 1,
+            "points_ci95_cluster_bootstrap": [
+              43.3333,
+              80.0
+            ],
+            "macro_group_points": 67.460317,
+            "n_groups": 2,
+            "group_spearman": 0.652017,
+            "valid_ranking_groups": 2
+          },
+          "finger_distance": {
+            "n": 30,
+            "subjects": 30,
+            "clusters": 30,
+            "status": {
+              "answered": 30
+            },
+            "coverage": 1.0,
+            "points_all": 25.106667,
+            "selective_utility": -0.497867,
+            "mae_answered": 8.646667,
+            "median_ae_answered": 6.915,
+            "bias_answered": 8.646667,
+            "spearman_answered": 0.603627,
+            "unit": "厘米",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              17.2467,
+              33.6867
+            ],
+            "macro_group_points": 25.106667,
+            "n_groups": 1,
+            "group_spearman": 0.603627,
+            "valid_ranking_groups": 1
+          },
+          "finger_distance_control": {
+            "n": 30,
+            "subjects": 30,
+            "clusters": 30,
+            "status": {
+              "answered": 30
+            },
+            "coverage": 1.0,
+            "points_all": 48.356667,
+            "selective_utility": -0.032867,
+            "mae_answered": 5.366667,
+            "median_ae_answered": 4.525,
+            "bias_answered": 5.366667,
+            "spearman_answered": 0.800756,
+            "unit": "厘米",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              38.37,
+              57.1
+            ],
+            "macro_group_points": 48.356667,
+            "n_groups": 1,
+            "group_spearman": 0.800756,
+            "valid_ranking_groups": 1
+          },
+          "fitness_index": {
+            "n": 71,
+            "subjects": 71,
+            "clusters": 71,
+            "status": {
+              "abstain": 71
+            },
+            "coverage": 0.0,
+            "points_all": 0.0,
+            "selective_utility": 0.0,
+            "mae_answered": null,
+            "median_ae_answered": null,
+            "bias_answered": null,
+            "spearman_answered": null,
+            "unit": "标准分之和",
+            "scale_cap": 70,
+            "points_ci95_cluster_bootstrap": [
+              0.0,
+              0.0
+            ],
+            "macro_group_points": 0.0,
+            "n_groups": 2,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "grip": {
+            "n": 24,
+            "subjects": 24,
+            "clusters": 24,
+            "status": {
+              "answered": 24
+            },
+            "coverage": 1.0,
+            "points_all": 69.375,
+            "selective_utility": 0.3875,
+            "mae_answered": 3.0625,
+            "median_ae_answered": 3.05,
+            "bias_answered": -3.0625,
+            "spearman_answered": 0.918825,
+            "unit": "千克",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              66.5,
+              72.375
+            ],
+            "macro_group_points": 69.375,
+            "n_groups": 1,
+            "group_spearman": 0.918825,
+            "valid_ranking_groups": 1
+          },
+          "grip_control": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 85.076923,
+            "selective_utility": 0.701538,
+            "mae_answered": 1.492308,
+            "median_ae_answered": 1.4,
+            "bias_answered": -0.269231,
+            "spearman_answered": 0.813078,
+            "unit": "千克",
+            "scale_cap": 10,
+            "points_ci95_cluster_bootstrap": [
+              80.8077,
+              88.8462
+            ],
+            "macro_group_points": 85.076923,
+            "n_groups": 1,
+            "group_spearman": 0.813078,
+            "valid_ranking_groups": 1
+          },
+          "grip_sum_lb": {
+            "n": 43,
+            "subjects": 43,
+            "clusters": 43,
+            "status": {
+              "answered": 38,
+              "abstain": 5
+            },
+            "coverage": 0.883721,
+            "points_all": 64.883721,
+            "selective_utility": 0.413953,
+            "mae_answered": 10.631579,
+            "median_ae_answered": 9.0,
+            "bias_answered": -4.105263,
+            "spearman_answered": 0.924952,
+            "unit": "磅",
+            "scale_cap": 40,
+            "points_ci95_cluster_bootstrap": [
+              55.0,
+              73.314
+            ],
+            "macro_group_points": 64.883721,
+            "n_groups": 1,
+            "group_spearman": 0.924952,
+            "valid_ranking_groups": 1
+          },
+          "grip_sum_lb_control": {
+            "n": 36,
+            "subjects": 36,
+            "clusters": 36,
+            "status": {
+              "answered": 32,
+              "abstain": 4
+            },
+            "coverage": 0.888889,
+            "points_all": 68.611111,
+            "selective_utility": 0.483333,
+            "mae_answered": 9.125,
+            "median_ae_answered": 8.0,
+            "bias_answered": -4.1875,
+            "spearman_answered": 0.905422,
+            "unit": "磅",
+            "scale_cap": 40,
+            "points_ci95_cluster_bootstrap": [
+              58.4028,
+              78.0556
+            ],
+            "macro_group_points": 68.611111,
+            "n_groups": 1,
+            "group_spearman": 0.905422,
+            "valid_ranking_groups": 1
+          },
+          "oxygen": {
+            "n": 14,
+            "subjects": 14,
+            "clusters": 14,
+            "status": {
+              "answered": 14
+            },
+            "coverage": 1.0,
+            "points_all": 91.92,
+            "selective_utility": 0.8384,
+            "mae_answered": 40.4,
+            "median_ae_answered": 29.0,
+            "bias_answered": -27.4,
+            "spearman_answered": 0.980176,
+            "unit": "毫升/分钟",
+            "scale_cap": 500,
+            "points_ci95_cluster_bootstrap": [
+              88.4114,
+              94.9
+            ],
+            "macro_group_points": 91.92,
+            "n_groups": 1,
+            "group_spearman": 0.980176,
+            "valid_ranking_groups": 1
+          },
+          "oxygen_control": {
+            "n": 31,
+            "subjects": 31,
+            "clusters": 31,
+            "status": {
+              "answered": 31
+            },
+            "coverage": 1.0,
+            "points_all": 82.158065,
+            "selective_utility": 0.643161,
+            "mae_answered": 89.209677,
+            "median_ae_answered": 50.0,
+            "bias_answered": -70.596774,
+            "spearman_answered": 0.968542,
+            "unit": "毫升/分钟",
+            "scale_cap": 500,
+            "points_ci95_cluster_bootstrap": [
+              73.2355,
+              89.6161
+            ],
+            "macro_group_points": 81.832917,
+            "n_groups": 2,
+            "group_spearman": 0.94478,
+            "valid_ranking_groups": 2
+          },
+          "qg_hr": {
+            "n": 32,
+            "subjects": 32,
+            "clusters": 32,
+            "status": {
+              "answered": 32
+            },
+            "coverage": 1.0,
+            "points_all": 85.609375,
+            "selective_utility": 0.712188,
+            "mae_answered": 2.878125,
+            "median_ae_answered": 2.435,
+            "bias_answered": -1.920625,
+            "spearman_answered": 0.91239,
+            "unit": "次/分",
+            "scale_cap": 20,
+            "points_ci95_cluster_bootstrap": [
+              81.3688,
+              89.3922
+            ],
+            "macro_group_points": 85.609375,
+            "n_groups": 1,
+            "group_spearman": 0.91239,
+            "valid_ranking_groups": 1
+          },
+          "rank": {
+            "n": 41,
+            "subjects": 41,
+            "clusters": 23,
+            "status": {
+              "abstain": 28,
+              "answered": 13
+            },
+            "coverage": 0.317073,
+            "points_all": 23.658537,
+            "selective_utility": 0.156098,
+            "mae_answered": 1.0,
+            "median_ae_answered": 1.0,
+            "bias_answered": 0.230769,
+            "spearman_answered": 0.407953,
+            "exact_all": 0.146341,
+            "exact_answered": 0.461538,
+            "within_one_all": 0.243902,
+            "chance_exact_full_coverage": 0.22921,
+            "normalized_mae_answered": 0.253846,
+            "unit": "名",
+            "scale_cap": "field_size_minus_one",
+            "points_ci95_cluster_bootstrap": [
+              8.0,
+              39.9206
+            ],
+            "macro_group_points": 19.408213,
+            "n_groups": 23,
+            "group_spearman": 0.066987,
+            "valid_ranking_groups": 2
+          },
+          "round_rank": {
+            "n": 101,
+            "subjects": 101,
+            "clusters": 22,
+            "status": {
+              "abstain": 48,
+              "answered": 53
+            },
+            "coverage": 0.524752,
+            "points_all": 45.544554,
+            "selective_utility": 0.386139,
+            "mae_answered": 0.924528,
+            "median_ae_answered": 1.0,
+            "bias_answered": 0.018868,
+            "spearman_answered": 0.756035,
+            "exact_all": 0.217822,
+            "exact_answered": 0.415094,
+            "within_one_all": 0.415842,
+            "chance_exact_full_coverage": 0.125,
+            "normalized_mae_answered": 0.132075,
+            "unit": "名",
+            "scale_cap": "field_size_minus_one",
+            "points_ci95_cluster_bootstrap": [
+              41.0256,
+              49.6032
+            ],
+            "macro_group_points": 49.644403,
+            "n_groups": 22,
+            "group_spearman": 0.754545,
+            "valid_ranking_groups": 11
+          },
+          "seated_walk": {
+            "n": 73,
+            "subjects": 73,
+            "clusters": 73,
+            "status": {
+              "abstain": 73
+            },
+            "coverage": 0.0,
+            "points_all": 0.0,
+            "selective_utility": 0.0,
+            "mae_answered": null,
+            "median_ae_answered": null,
+            "bias_answered": null,
+            "spearman_answered": null,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              0.0,
+              0.0
+            ],
+            "macro_group_points": 0.0,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "seated_walk_control": {
+            "n": 78,
+            "subjects": 78,
+            "clusters": 78,
+            "status": {
+              "abstain": 78
+            },
+            "coverage": 0.0,
+            "points_all": 0.0,
+            "selective_utility": 0.0,
+            "mae_answered": null,
+            "median_ae_answered": null,
+            "bias_answered": null,
+            "spearman_answered": null,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              0.0,
+              0.0
+            ],
+            "macro_group_points": 0.0,
+            "n_groups": 1,
+            "group_spearman": null,
+            "valid_ranking_groups": 0
+          },
+          "teacher": {
+            "n": 12,
+            "subjects": 12,
+            "clusters": 12,
+            "status": {
+              "answered": 12
+            },
+            "coverage": 1.0,
+            "points_all": 49.441125,
+            "selective_utility": -0.011177,
+            "mae_answered": 1.532482,
+            "median_ae_answered": 1.367903,
+            "bias_answered": 1.291583,
+            "spearman_answered": 0.48951,
+            "unit": "分",
+            "scale_cap": 3,
+            "points_ci95_cluster_bootstrap": [
+              32.2656,
+              66.5582
+            ],
+            "macro_group_points": 49.441125,
+            "n_groups": 1,
+            "group_spearman": 0.48951,
+            "valid_ranking_groups": 1
+          },
+          "tug": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 68.641026,
+            "selective_utility": 0.372821,
+            "mae_answered": 0.940769,
+            "median_ae_answered": 0.953334,
+            "bias_answered": 0.940769,
+            "spearman_answered": 0.84547,
+            "unit": "秒",
+            "scale_cap": 3,
+            "points_ci95_cluster_bootstrap": [
+              67.1368,
+              70.1966
+            ],
+            "macro_group_points": 68.641026,
+            "n_groups": 1,
+            "group_spearman": 0.84547,
+            "valid_ranking_groups": 1
+          },
+          "tug_control": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 26
+            },
+            "coverage": 1.0,
+            "points_all": 87.615386,
+            "selective_utility": 0.752308,
+            "mae_answered": 0.371538,
+            "median_ae_answered": 0.361667,
+            "bias_answered": 0.371538,
+            "spearman_answered": 0.918605,
+            "unit": "秒",
+            "scale_cap": 3,
+            "points_ci95_cluster_bootstrap": [
+              85.8718,
+              89.3462
+            ],
+            "macro_group_points": 87.615386,
+            "n_groups": 1,
+            "group_spearman": 0.918605,
+            "valid_ranking_groups": 1
+          },
+          "walk": {
+            "n": 23,
+            "subjects": 23,
+            "clusters": 23,
+            "status": {
+              "answered": 19,
+              "abstain": 4
+            },
+            "coverage": 0.826087,
+            "points_all": 52.398551,
+            "selective_utility": 0.221884,
+            "mae_answered": 47.979474,
+            "median_ae_answered": 38.47,
+            "bias_answered": -2.859474,
+            "spearman_answered": 0.791045,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              37.9319,
+              67.2395
+            ],
+            "macro_group_points": 52.398551,
+            "n_groups": 1,
+            "group_spearman": 0.791045,
+            "valid_ranking_groups": 1
+          },
+          "walk6": {
+            "n": 54,
+            "subjects": 54,
+            "clusters": 54,
+            "status": {
+              "answered": 54
+            },
+            "coverage": 1.0,
+            "points_all": 59.274691,
+            "selective_utility": 0.185494,
+            "mae_answered": 51.555556,
+            "median_ae_answered": 31.0,
+            "bias_answered": -43.074074,
+            "spearman_answered": 0.426691,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              49.4599,
+              68.7037
+            ],
+            "macro_group_points": 59.274691,
+            "n_groups": 2,
+            "group_spearman": 0.499685,
+            "valid_ranking_groups": 2
+          },
+          "walk6_control": {
+            "n": 27,
+            "subjects": 27,
+            "clusters": 27,
+            "status": {
+              "answered": 27
+            },
+            "coverage": 1.0,
+            "points_all": 93.703704,
+            "selective_utility": 0.874074,
+            "mae_answered": 7.555556,
+            "median_ae_answered": 6.0,
+            "bias_answered": 2.37037,
+            "spearman_answered": 0.976609,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              91.9753,
+              95.3086
+            ],
+            "macro_group_points": 93.703704,
+            "n_groups": 1,
+            "group_spearman": 0.976609,
+            "valid_ranking_groups": 1
+          },
+          "walk_control": {
+            "n": 26,
+            "subjects": 26,
+            "clusters": 26,
+            "status": {
+              "answered": 22,
+              "abstain": 4
+            },
+            "coverage": 0.846154,
+            "points_all": 55.242949,
+            "selective_utility": 0.258705,
+            "mae_answered": 43.459545,
+            "median_ae_answered": 34.63,
+            "bias_answered": 25.541364,
+            "spearman_answered": 0.875776,
+            "unit": "米",
+            "scale_cap": 120,
+            "points_ci95_cluster_bootstrap": [
+              40.9558,
+              68.4596
+            ],
+            "macro_group_points": 55.242949,
+            "n_groups": 1,
+            "group_spearman": 0.875776,
+            "valid_ranking_groups": 1
+          }
+        }
+      }
+    }
+  }
+}
