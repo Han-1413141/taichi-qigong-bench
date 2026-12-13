@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="260" viewBox="0 0 1080 260" role="img" aria-labelledby="title desc">
+<title id="title">日本比赛测试卷</title>
+<desc id="desc">误差更小，答了几题？。日本比赛    ·    702 道得分预测题。固定上次分数和 matched 回答全部题目，selective 弃答 179 题。</desc>
+<rect x="0" y="0" width="1080" height="260" fill="#102b31" rx="14" opacity="1"/>
+<defs><pattern id="dots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="15" cy="14" r=".8" fill="#bad2cc" opacity=".14"/></pattern></defs>
+<rect x="450" y="0" width="630" height="260" fill="url(#dots)" rx="12" opacity="1"/>
+<rect x="42" y="34" width="22" height="4" fill="#f3c27c" rx="0" opacity="1"/>
+<text x="79" y="42" fill="#f3c27c" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="600" text-anchor="start" letter-spacing="2.1">TAI CHI &amp; QIGONG</text>
+<text x="42" y="113" fill="#fff9eb" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="38" font-weight="600" text-anchor="start" letter-spacing="0">误差更小，答了几题？</text>
+<text x="43" y="158" fill="#bad2cc" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">日本比赛    ·    702 道得分预测题</text>
+<line x1="43" y1="196" x2="412" y2="196" stroke="#47696b" stroke-width="1" opacity="1"/>
+<text x="43" y="231" fill="#80d6be" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="600" text-anchor="start" letter-spacing="2.5">FIVE ARTS BENCH</text>
+<text x="410" y="231" fill="#f3c27c" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="600" text-anchor="end" letter-spacing="1.2">山   /   07</text>
+<text x="511" y="46" fill="#bad2cc" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="500" text-anchor="start" letter-spacing="0">程序</text>
+<text x="755" y="46" fill="#bad2cc" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0">作答数 / 702</text>
+<text x="1036" y="46" fill="#bad2cc" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="500" text-anchor="end" letter-spacing="0">平均绝对误差（分）</text>
+<text x="511" y="98" fill="#fff9eb" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="start" letter-spacing="0">last</text>
+<rect x="633" y="85" width="192" height="12" fill="#3d565d" rx="3" opacity="1"/>
+<rect x="633" y="85" width="192.0" height="12" fill="#80d6be" rx="3" opacity="1"/>
+<text x="884" y="97" fill="#80d6be" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600" text-anchor="end" letter-spacing="0">702</text>
+<text x="1027" y="98" fill="#fff9eb" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="end" letter-spacing="0">0.1751</text>
+<text x="511" y="153" fill="#fff9eb" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="start" letter-spacing="0">matched</text>
+<rect x="633" y="140" width="192" height="12" fill="#3d565d" rx="3" opacity="1"/>
+<rect x="633" y="140" width="192.0" height="12" fill="#80d6be" rx="3" opacity="1"/>
+<text x="884" y="152" fill="#80d6be" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600" text-anchor="end" letter-spacing="0">702</text>
+<text x="1027" y="153" fill="#fff9eb" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="end" letter-spacing="0">0.1684</text>
+<text x="511" y="208" fill="#fff9eb" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="start" letter-spacing="0">selective</text>
+<rect x="633" y="195" width="192" height="12" fill="#3d565d" rx="3" opacity="1"/>
+<rect x="633" y="195" width="143.04" height="12" fill="#f3c27c" rx="3" opacity="1"/>
+<text x="884" y="207" fill="#f3c27c" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600" text-anchor="end" letter-spacing="0">523</text>
+<text x="1027" y="208" fill="#fff9eb" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="end" letter-spacing="0">0.1534</text>
+</svg>
